@@ -63,6 +63,7 @@ Across 144 physical roundtrip runs (36 quasi-static $\pm 90^\circ$ sweeps + 108 
 
 ```text
 .
+├── EXECUTION.md                      # Quick-start execution commands for Digital Twin & hardware
 ├── controllers/
 │   └── sp_adrc/                      # SP-ADRC / SPARDC controller, digital twin models, & benchmarks
 │       ├── sp_adrc_controller.py     # Core SP-ADRC controller implementation
@@ -76,6 +77,7 @@ Across 144 physical roundtrip runs (36 quasi-static $\pm 90^\circ$ sweeps + 108 
 ├── docs/
 │   ├── COMPREHENSIVE_SYSTEM_IDENTIFICATION_REPORT.pdf
 │   ├── DIGITAL_TWIN_AND_CONTROL_OPTIMIZATION_GUIDE.md
+│   ├── PROCEDURE.md                  # End-to-end characterization, Digital Twin & SPARDC-V3.2 procedure
 │   └── evaluating the digital twin.pdf
 ├── experiments/
 │   ├── angle_characterization/       # Angle-by-angle characterization CSVs & reports (0°–330°)
