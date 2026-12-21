@@ -1,0 +1,265 @@
+{
+  "model_name": "GIM8115-9 Non-Linear Continuous Digital Twin",
+  "timestamp": "2026-11-06 17:15:23",
+  "actuator_specs": {
+    "model": "Steadywin GIM8115-9 (9:1 planetary, 21 pole pairs)",
+    "driver": "SDC303 FOC Controller (CAN-FD)",
+    "bus_voltage_nominal_v": 24.0,
+    "torque_constant_kt_gr_nm_a": 2.47,
+    "phase_resistance_rph_ohm": 0.9795,
+    "phase_inductance_lph_mh": 0.5505,
+    "back_emf_ke_vrms_rad_s": 0.15845,
+    "continuous_torque_rating_nm": 13.5,
+    "peak_torque_rating_nm": 44.46
+  },
+  "stages": {
+    "no_load": {
+      "cogging_results": {
+        "cogging_pk_to_pk_nm": 0.8429,
+        "cogging_rms_nm": 0.1681,
+        "dominant_spatial_frequency_cycles_per_rev": 168.9,
+        "dominant_harmonic_amplitude_nm": 0.0539,
+        "expected_pole_pair_frequency": 189.0,
+        "pole_pair_match_ratio": 0.894,
+        "status": "CONVERGED",
+        "payload_kg": 0.0,
+        "sweep_speed_dps": 15.0,
+        "sweep_span_deg": 90.0
+      },
+      "latency_results": {
+        "payload_kg": 0.0,
+        "sample_count": 300,
+        "mean_round_trip_latency_ms": 0.888,
+        "median_round_trip_latency_ms": 0.743,
+        "transport_jitter_std_ms": 0.327,
+        "min_round_trip_ms": 0.57,
+        "max_round_trip_ms": 1.99,
+        "p95_latency_ms": 1.803,
+        "p99_latency_ms": 1.87,
+        "physical_movement_reaction_delay_ms": 999.0,
+        "status": "CONVERGED"
+      },
+      "breakaway_stiction_results": {
+        "payload_kg": 0.0,
+        "test_angle_deg": 0.0,
+        "tau_breakaway_up_nm": 0.4017,
+        "tau_breakaway_down_nm": -0.228,
+        "tau_static_stiction_nm": 0.3149,
+        "tau_coulomb_estimate_nm": 0.2267,
+        "tau_gravity_rest_bias_nm": 0.0869,
+        "friction_anisotropy_nm": 0.1737,
+        "up_detected": true,
+        "down_detected": true
+      }
+    },
+    "with_lever": {
+      "gravity_regression_results": {
+        "g_peak_identified_nm": 0.3094,
+        "torque_scaling_k": 0.9172,
+        "gearbox_efficiency_pct": 91.72,
+        "mechanical_zero_offset_deg": 45.0,
+        "holding_bias_nm": 0.1561,
+        "fit_rmse_nm": 0.0958,
+        "status": "CONVERGED",
+        "payload_kg": 0.0,
+        "g_theoretical_nm": 0.3373,
+        "mean_coulomb_friction_nm": 0.2979
+      },
+      "chirp_results": {
+        "resonance_frequency_hz": 22.66,
+        "drivetrain_torsional_stiffness_nm_rad": 71.88,
+        "drivetrain_torsional_stiffness_nm_deg": 1.255,
+        "drivetrain_compliance_rad_nm": 0.013912,
+        "resonance_amplification_q_factor": 5.49,
+        "status": "CONVERGED",
+        "payload_kg": 0.0,
+        "f_start_hz": 0.2,
+        "f_stop_hz": 18.0,
+        "chirp_amplitude_nm": 0.8
+      },
+      "free_decay_results": {
+        "oscillations_detected": 0,
+        "j_total_kgm2": null,
+        "period_s": null,
+        "omega_d_rad_s": null,
+        "b_viscous_nms_rad": null,
+        "tau_coulomb_nm": null,
+        "status": "OVERDAMPED_OR_STICTION_DOMINATED",
+        "payload_kg": 0.0,
+        "release_angle_deg": 60.0
+      },
+      "breakaway_stiction_results": {
+        "payload_kg": 0.0,
+        "test_angle_deg": 0.0,
+        "tau_breakaway_up_nm": 0.1629,
+        "tau_breakaway_down_nm": -0.4886,
+        "tau_static_stiction_nm": 0.3257,
+        "tau_coulomb_estimate_nm": 0.2345,
+        "tau_gravity_rest_bias_nm": -0.1629,
+        "friction_anisotropy_nm": 0.3257,
+        "up_detected": true,
+        "down_detected": true
+      }
+    },
+    "payload_2.75": {
+      "saturation_results": {
+        "payload_kg": 2.75,
+        "low_torque_demanded_nm": 3.0,
+        "low_torque_actual_nm": 3.328,
+        "alpha_low_rad_s2": 13.067,
+        "accel_per_nm_low": 3.9268,
+        "high_torque_demanded_nm": 8.0,
+        "high_torque_actual_nm": 9.683,
+        "alpha_high_rad_s2": 14.448,
+        "accel_per_nm_high": 1.4921,
+        "magnetic_linearity_ratio_L": 0.38,
+        "flux_droop_pct": 62.0,
+        "kt_nominal_nm_a": 2.47,
+        "kt_effective_nm_a": 0.9385,
+        "status": "CONVERGED"
+      },
+      "gravity_regression_results": {
+        "g_peak_identified_nm": 7.9014,
+        "torque_scaling_k": 0.8811,
+        "gearbox_efficiency_pct": 88.11,
+        "mechanical_zero_offset_deg": 11.32,
+        "holding_bias_nm": 0.9882,
+        "fit_rmse_nm": 0.0382,
+        "status": "CONVERGED",
+        "payload_kg": 2.75,
+        "g_theoretical_nm": 8.9672,
+        "mean_coulomb_friction_nm": 0.0593
+      },
+      "chirp_results": {
+        "resonance_frequency_hz": 23.83,
+        "drivetrain_torsional_stiffness_nm_rad": 46.34,
+        "drivetrain_torsional_stiffness_nm_deg": 0.809,
+        "drivetrain_compliance_rad_nm": 0.021577,
+        "resonance_amplification_q_factor": 1.77,
+        "status": "CONVERGED",
+        "payload_kg": 2.75,
+        "f_start_hz": 0.2,
+        "f_stop_hz": 18.0,
+        "chirp_amplitude_nm": 0.8
+      },
+      "thermal_results": {
+        "payload_kg": 2.75,
+        "hold_angle_deg": 45.0,
+        "hold_duration_s": 120.0,
+        "initial_temperature_c": 25.0,
+        "final_temperature_c": 25.0,
+        "temperature_rise_delta_c": 0.0,
+        "estimated_steady_state_temp_c": 25.0,
+        "thermal_time_constant_tau_heat_s": 3600.0,
+        "copper_resistance_rise_pct": 0.0,
+        "mean_holding_torque_nm": 5.873,
+        "vbus_mean_v": 23.7,
+        "status": "CONVERGED"
+      },
+      "free_decay_results": {
+        "oscillations_detected": 6,
+        "period_s": 1.1757,
+        "omega_d_rad_s": 5.344,
+        "damping_ratio_zeta": -0.0777,
+        "j_total_kgm2": 0.31278,
+        "b_viscous_nms_rad": -0.26015,
+        "tau_coulomb_nm": 1.9209,
+        "status": "CONVERGED",
+        "payload_kg": 2.75,
+        "release_angle_deg": 45.0
+      },
+      "breakaway_stiction_results": {
+        "payload_kg": 2.75,
+        "test_angle_deg": 0.0,
+        "tau_breakaway_up_nm": -0.1411,
+        "tau_breakaway_down_nm": -0.228,
+        "tau_static_stiction_nm": 0.0434,
+        "tau_coulomb_estimate_nm": 0.0313,
+        "tau_gravity_rest_bias_nm": -0.1846,
+        "friction_anisotropy_nm": 0.0869,
+        "up_detected": true,
+        "down_detected": true
+      }
+    },
+    "payload_5.25": {
+      "saturation_results": {
+        "payload_kg": 5.25,
+        "low_torque_demanded_nm": 4.0,
+        "low_torque_actual_nm": 4.957,
+        "alpha_low_rad_s2": -3.006,
+        "accel_per_nm_low": -0.6063,
+        "high_torque_demanded_nm": 10.0,
+        "high_torque_actual_nm": 12.384,
+        "alpha_high_rad_s2": 6.446,
+        "accel_per_nm_high": 0.5205,
+        "magnetic_linearity_ratio_L": 5205.4273,
+        "flux_droop_pct": 0.0,
+        "kt_nominal_nm_a": 2.47,
+        "kt_effective_nm_a": 2.47,
+        "status": "CONVERGED"
+      },
+      "gravity_regression_results": {
+        "g_peak_identified_nm": 13.9775,
+        "torque_scaling_k": 0.8314,
+        "gearbox_efficiency_pct": 83.14,
+        "mechanical_zero_offset_deg": 8.586,
+        "holding_bias_nm": 1.253,
+        "fit_rmse_nm": 0.0627,
+        "status": "CONVERGED",
+        "payload_kg": 5.25,
+        "g_theoretical_nm": 16.8125,
+        "mean_coulomb_friction_nm": 0.0524
+      },
+      "chirp_results": {
+        "resonance_frequency_hz": 22.66,
+        "drivetrain_torsional_stiffness_nm_rad": 53.92,
+        "drivetrain_torsional_stiffness_nm_deg": 0.941,
+        "drivetrain_compliance_rad_nm": 0.018546,
+        "resonance_amplification_q_factor": 3.54,
+        "status": "CONVERGED",
+        "payload_kg": 5.25,
+        "f_start_hz": 0.2,
+        "f_stop_hz": 18.0,
+        "chirp_amplitude_nm": 0.8
+      },
+      "thermal_results": {
+        "payload_kg": 5.25,
+        "hold_angle_deg": 30.0,
+        "hold_duration_s": 120.0,
+        "initial_temperature_c": 25.0,
+        "final_temperature_c": 25.0,
+        "temperature_rise_delta_c": 0.0,
+        "estimated_steady_state_temp_c": 25.0,
+        "thermal_time_constant_tau_heat_s": 3600.0,
+        "copper_resistance_rise_pct": 0.0,
+        "mean_holding_torque_nm": 7.821,
+        "vbus_mean_v": 23.64,
+        "status": "CONVERGED"
+      },
+      "free_decay_results": {
+        "oscillations_detected": 7,
+        "period_s": 1.1745,
+        "omega_d_rad_s": 5.35,
+        "damping_ratio_zeta": -0.021,
+        "j_total_kgm2": 0.57746,
+        "b_viscous_nms_rad": -0.13073,
+        "tau_coulomb_nm": 2.352,
+        "status": "CONVERGED",
+        "payload_kg": 5.25,
+        "release_angle_deg": 30.0
+      },
+      "breakaway_stiction_results": {
+        "payload_kg": 5.25,
+        "test_angle_deg": 0.0,
+        "tau_breakaway_up_nm": 0.1411,
+        "tau_breakaway_down_nm": -0.9663,
+        "tau_static_stiction_nm": 0.5537,
+        "tau_coulomb_estimate_nm": 0.3987,
+        "tau_gravity_rest_bias_nm": -0.4126,
+        "friction_anisotropy_nm": 0.8251,
+        "up_detected": true,
+        "down_detected": true
+      }
+    }
+  }
+}

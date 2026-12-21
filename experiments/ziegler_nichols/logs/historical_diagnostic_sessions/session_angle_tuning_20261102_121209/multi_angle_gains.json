@@ -1,0 +1,68 @@
+[
+  {
+    "angle_deg": 15.0,
+    "kp": 15.0,
+    "kd": 3.2,
+    "tff": 1.31,
+    "droop_deg": -0.20000000000000107,
+    "overshoot_pct": 3.573836817262302,
+    "noise_sigma_nm": 0.05363680113421474,
+    "iterations": 4,
+    "converged": false
+  },
+  {
+    "angle_deg": 30.0,
+    "kp": 15.0,
+    "kd": 3.2,
+    "tff": 2.88,
+    "droop_deg": -0.21999999999999886,
+    "overshoot_pct": 0.7292011932383125,
+    "noise_sigma_nm": 0.0653889780516989,
+    "iterations": 4,
+    "converged": true
+  },
+  {
+    "angle_deg": 45.0,
+    "kp": 15.0,
+    "kd": 3.2,
+    "tff": 4.43,
+    "droop_deg": -0.0899999999999963,
+    "overshoot_pct": 0.19780219780220532,
+    "noise_sigma_nm": 0.05494315243958972,
+    "iterations": 4,
+    "converged": true
+  },
+  {
+    "angle_deg": 60.0,
+    "kp": 15.0,
+    "kd": 3.2,
+    "tff": 5.72,
+    "droop_deg": -0.1428571428571459,
+    "overshoot_pct": 0.46280991735537375,
+    "noise_sigma_nm": 0.05986000296231644,
+    "iterations": 4,
+    "converged": true
+  },
+  {
+    "angle_deg": 75.0,
+    "kp": 15.0,
+    "kd": 3.2,
+    "tff": 6.48,
+    "droop_deg": 0.18999999999999773,
+    "overshoot_pct": 0.0,
+    "noise_sigma_nm": 0.06462845143351253,
+    "iterations": 4,
+    "converged": true
+  },
+  {
+    "angle_deg": 90.0,
+    "kp": 15.0,
+    "kd": 3.2,
+    "tff": 6.98,
+    "droop_deg": -0.010000000000005116,
+    "overshoot_pct": 0.01104972375691173,
+    "noise_sigma_nm": 0.057825030807514756,
+    "iterations": 3,
+    "converged": true
+  }
+]

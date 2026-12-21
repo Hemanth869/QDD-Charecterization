@@ -1,0 +1,11 @@
+# started : 2026-11-02 12:28:04 +0530
+# note    : opt90_step7
+# command : actuator_sdk_share/applications/joitctrl.py --can fdb0 --id 5 --motor delta --pos 90.0 --from 0.0 --kp 90.0 --kd 3.40 --tff 3.50 --speed 20.0 --smooth --budget 14.0 --hold 4.0 --duration 11.5 --rate 50 --log opt90_step7
+# columns : <elapsed h:mm:ss.mmm>  <stdout line>
+0:00:00.000  [log] /home/pranit/Documents/actuator_sdk_can_fd/actuator_sdk_share/applications/logs/moveto-20261102-122804-id5-opt90_step7.log
+0:00:02.669  motor: delta  (torque range ±44.46 N·m)
+0:00:02.669  cmd: p=+90°  v=+0°/s  kp=90  kd=3.4  t_ff=+3.5N·m  @50Hz  Ctrl-C to stop.  [home -30.64°]
+0:00:02.719  [ramp] kp=90 + budget 14N·m ⇒ setpoint leashed to ±8.9° of measured position
+0:00:02.719  [speed] 20°/s ⇒ 4.5s to cover 90.0°
+0:00:02.770  [fault] timeout
+0:00:03.614  [done] disabled

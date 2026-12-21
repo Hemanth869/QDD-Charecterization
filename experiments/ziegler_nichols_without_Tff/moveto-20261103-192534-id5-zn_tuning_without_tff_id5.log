@@ -1,0 +1,21 @@
+# started : 2026-11-03 19:25:34 +0530
+# note    : zn_tuning_without_tff_id5
+# command : .agent/ziegler_nichols_all_angles_optimizer.py --id 5 --tff 0.0
+# columns : <elapsed h:mm:ss.mmm>  <stdout line>
+0:00:00.003  ============================================================================
+0:00:00.004        ZIEGLER-NICHOLS ALL-ANGLES AUTONOMOUS GAIN OPTIMIZER      
+0:00:00.004  ============================================================================
+0:00:00.004  CAN Interface     : fdb0 (1 Mbps)
+0:00:00.004  CAN Node ID       : 5 (delta)
+0:00:00.004  Fixed |T_ff|      : 0.00 N·m (Pure PD (Zero Feedforward))
+0:00:00.004  Error Ceiling     : <= 1.50° (Dynamic Termination)
+0:00:00.004  Evaluation Budget : STRICTLY ZERO (--budget 0, Instantaneous Steps)
+0:00:00.004  Total Angles      : 12 [15.0, 30.0, 45.0, 60.0, 75.0, 90.0, 105.0, 120.0, 135.0, 150.0, 165.0, 180.0]
+0:00:00.004  Output Directory  : /home/pranit/Documents/actuator_sdk_can_fd/ziegler_nichols_without_Tff
+0:00:00.004  Log File          : /home/pranit/Documents/actuator_sdk_can_fd/ziegler_nichols_without_Tff/moveto-20261103-192534-id5-zn_tuning_without_tff_id5.log
+0:00:00.004  ============================================================================
+0:00:00.004  
+0:00:04.760  
+0:00:04.760  [SHUTDOWN] Returning arm to 0.0° equilibrium and disabling.
+0:00:05.710  raw=(none)                   pos=   +0.00°  vel=   +0.0°/s (  +0.0rpm)  torque= +0.00N·m  vbus= 0.00V
+0:00:08.667  [DONE] Actuator safely parked at 0.0° and disabled.

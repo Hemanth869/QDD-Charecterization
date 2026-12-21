@@ -1,0 +1,3 @@
+iteration,kp,kd,fixed_tff,settled_a,droop_a,os_pct_a,ringing_a,noise_a,peak_tau_a,settled_b,droop_b,hysteresis,coulomb_tau,status,reasons
+1,35.0,2.5,-3.0,210.90,-0.90,0.0,0,0.058,5.96,210.57,-0.57,0.33,0.10,ITERATING,Overshoot 2.8% > 2.0%
+2,35.0,2.9,-3.0,210.57,-0.57,0.0,0,0.056,5.74,210.74,-0.74,0.17,0.05,CONVERGED,Target droop <= 1.5° achieved (0.74°) with confirmed overshoot/damping boundary

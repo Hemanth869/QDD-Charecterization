@@ -1,0 +1,9 @@
+iteration,kp,kd,fixed_tff,settled_a,droop_a,os_pct_a,ringing_a,noise_a,peak_tau_a,settled_b,droop_b,hysteresis,coulomb_tau,status,reasons
+1,35.0,2.5,3.0,71.47,3.53,6.5,0,0.051,12.06,71.30,3.70,0.17,0.05,ITERATING,Droop 3.70° > 1.5°; Overshoot 6.7% > 2.0%
+2,50.0,2.8,3.0,72.47,2.53,12.9,0,0.065,13.60,72.31,2.69,0.17,0.07,ITERATING,Droop 2.69° > 1.5°; Overshoot 12.9% > 2.0%
+3,65.0,3.1,3.0,73.14,1.86,12.5,0,0.057,15.06,72.81,2.19,0.33,0.19,ITERATING,Droop 2.19° > 1.5°; Overshoot 12.9% > 2.0%
+4,80.0,3.4,3.0,73.31,1.69,16.7,0,0.066,15.95,73.31,1.69,0.00,0.00,ITERATING,Droop 1.69° > 1.5°; Overshoot 17.2% > 2.0%
+5,95.0,3.7,3.0,73.47,1.53,20.0,0,0.067,16.56,73.47,1.53,0.00,0.00,ITERATING,Droop 1.53° > 1.5°; Overshoot 20.0% > 2.0%
+6,110.0,4.0,3.0,73.64,1.36,20.7,0,0.067,17.58,73.81,1.19,0.17,0.16,ITERATING,Overshoot 20.7% > 2.0%
+7,110.0,4.4,3.0,73.64,1.36,17.2,0,0.062,16.88,73.64,1.36,0.00,0.00,ITERATING,Overshoot 17.2% > 2.0%
+8,110.0,4.8,3.0,73.64,1.36,13.8,0,0.072,17.08,73.64,1.36,0.00,0.00,CONVERGED,Target droop <= 1.5° achieved (1.36°) with confirmed overshoot/damping boundary

@@ -1,0 +1,29 @@
+# started : 2026-10-29 17:32:21 +0530
+# note    : t4_2p5kg_step6nm
+# command : applications/joitctrl.py --can fdb0 --id 5 --tff 6.0 --kp 0 --kd 0 --duration 0.4 --log t4_2p5kg_step6nm
+# columns : <elapsed h:mm:ss.mmm>  <stdout line>
+0:00:00.000  [log] /home/pranit/Documents/actuator_sdk_can_fd/actuator_sdk_share/applications/logs/moveto-20261029-173221-id5-t4_2p5kg_step6nm.log
+0:00:01.611  motor: delta  (torque range ±44.46 N·m)
+0:00:01.611  cmd: p=+0°  v=+0°/s  kp=0  kd=0  t_ff=+6N·m  @50Hz  Ctrl-C to stop.  [home +10.27°]
+0:00:01.611  [ramp] OFF — stepping straight to the setpoint
+0:00:01.612  raw=05 7f d4 7f e7 fe 79 00  pos=   +3.01°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.03N·m  vbus=23.73V
+0:00:01.633  raw=05 7f ec 8e fa c0 76 00  pos=   +7.01°  vel= +301.6°/s ( +50.3rpm)  torque=+15.30N·m  vbus=23.14V
+0:00:01.654  raw=05 7f eb 84 69 1c 78 00  pos=   +6.85°  vel=  +88.8°/s ( +14.8rpm)  torque= +6.18N·m  vbus=23.53V
+0:00:01.675  raw=05 7f f5 81 c9 19 78 00  pos=   +8.52°  vel=  +35.9°/s (  +6.0rpm)  torque= +6.11N·m  vbus=23.53V
+0:00:01.696  raw=05 80 02 84 19 43 78 00  pos=  +10.69°  vel=  +82.5°/s ( +13.7rpm)  torque= +7.02N·m  vbus=23.53V
+0:00:01.717  raw=05 80 12 85 c9 45 78 00  pos=  +13.36°  vel= +116.5°/s ( +19.4rpm)  torque= +7.07N·m  vbus=23.53V
+0:00:01.739  raw=05 80 24 87 a9 60 78 00  pos=  +16.36°  vel= +154.3°/s ( +25.7rpm)  torque= +7.65N·m  vbus=23.53V
+0:00:01.760  raw=05 80 3a 88 79 62 78 00  pos=  +20.04°  vel= +170.6°/s ( +28.4rpm)  torque= +7.70N·m  vbus=23.53V
+0:00:01.782  raw=05 80 51 89 79 59 78 00  pos=  +23.88°  vel= +190.8°/s ( +31.8rpm)  torque= +7.50N·m  vbus=23.53V
+0:00:01.803  raw=05 80 6c 8a 89 59 78 00  pos=  +28.39°  vel= +212.2°/s ( +35.4rpm)  torque= +7.50N·m  vbus=23.53V
+0:00:01.824  raw=05 80 88 8a f9 55 78 00  pos=  +33.06°  vel= +221.0°/s ( +36.8rpm)  torque= +7.42N·m  vbus=23.53V
+0:00:01.845  raw=05 80 a5 8b d9 5e 77 00  pos=  +37.91°  vel= +238.6°/s ( +39.8rpm)  torque= +7.61N·m  vbus=23.33V
+0:00:01.866  raw=05 80 c4 8c 19 6d 78 00  pos=  +43.08°  vel= +243.7°/s ( +40.6rpm)  torque= +7.94N·m  vbus=23.53V
+0:00:01.888  raw=05 80 e2 8b f9 5f 77 00  pos=  +48.09°  vel= +241.1°/s ( +40.2rpm)  torque= +7.63N·m  vbus=23.33V
+0:00:01.909  raw=05 81 04 8c 99 65 77 00  pos=  +53.77°  vel= +253.7°/s ( +42.3rpm)  torque= +7.76N·m  vbus=23.33V
+0:00:01.931  raw=05 81 24 8c 59 5e 78 00  pos=  +59.11°  vel= +248.7°/s ( +41.5rpm)  torque= +7.61N·m  vbus=23.53V
+0:00:01.952  raw=05 81 46 8c c9 50 78 00  pos=  +64.79°  vel= +257.5°/s ( +42.9rpm)  torque= +7.31N·m  vbus=23.53V
+0:00:01.973  raw=05 81 66 8c 89 61 77 00  pos=  +70.13°  vel= +252.5°/s ( +42.1rpm)  torque= +7.68N·m  vbus=23.33V
+0:00:01.994  raw=05 81 85 8c 59 65 77 00  pos=  +75.31°  vel= +248.7°/s ( +41.5rpm)  torque= +7.76N·m  vbus=23.33V
+0:00:02.023  [peak] +15.30 N·m at +7.01°  (34% of the ±44.4599 N·m wire range)
+0:00:02.023  [done] disabled

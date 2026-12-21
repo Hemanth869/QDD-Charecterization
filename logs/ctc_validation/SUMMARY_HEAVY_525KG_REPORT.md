@@ -1,0 +1,29 @@
+# Heavy Payload (5.25 kg) Holding CTC Validation Report (18 Angles)
+- **Execution Timestamp:** `2026-11-02 16:50:45`
+- **Actuator:** Node ID 5 on `fdb0` (Profile: `delta`)
+- **Payload Configuration:** 5.25 kg Heavy Dynamic Rig
+- **Universal Controller Gains:** $K_p = 25.0\text{ N}\cdot\text{m/rad}$, $K_d = 2.00\text{ N}\cdot\text{m}\cdot\text{s/rad}$, Budget = $18.0\text{ N}\cdot\text{m}$
+- **Safe Descent Protocol:** Actuated return to $0.0^\circ$ before motor release to eliminate gravity shock
+
+## Performance Table across 18 Discrete Setpoints
+
+| # | Zone | Target (°) | $\tau_{ff}$ (N·m) | Expected Err | Settled (°) | Error (°) | Hold $\tau$ (N·m) | Peak $\tau$ (N·m) | Rest $0^\circ$ | Telemetry Log |
+| :-: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| 01 | Zone 1: Low Incline | **15.0°** | **+2.74** | `<= 0.20°` | **+16.03°** | **+1.03°** | +2.41 | +3.49 | `+0.17°` | [`moveto-20261102-164455-id5-hold525_p15.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-164455-id5-hold525_p15.log) |
+| 02 | Zone 1: Low Incline | **20.0°** | **+4.13** | `<= 0.20°` | **+21.60°** | **+1.60°** | +3.78 | +5.40 | `+0.17°` | [`moveto-20261102-164508-id5-hold525_p20.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-164508-id5-hold525_p20.log) |
+| 03 | Zone 1: Low Incline | **30.0°** | **+6.82** | `<= 0.20°` | **+32.40°** | **+2.40°** | +6.62 | +8.96 | `+0.17°` | [`moveto-20261102-164521-id5-hold525_p30.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-164521-id5-hold525_p30.log) |
+| 04 | Zone 1: Low Incline | **40.0°** | **+9.30** | `<= 0.25°` | **+43.08°** | **+3.08°** | +9.36 | +12.24 | `+0.33°` | [`moveto-20261102-164536-id5-hold525_p40.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-164536-id5-hold525_p40.log) |
+| 05 | Zone 1: Low Incline | **45.0°** | **+10.45** | `<= 0.25°` | **+48.43°** | **+3.43°** | +10.47 | +13.63 | `+0.33°` | [`moveto-20261102-164551-id5-hold525_p45.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-164551-id5-hold525_p45.log) |
+| 06 | Zone 2: Mid Ascent | **50.0°** | **+11.52** | `<= 0.25°` | **+53.61°** | **+3.61°** | +11.74 | +15.17 | `+0.33°` | [`moveto-20261102-164607-id5-hold525_p50.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-164607-id5-hold525_p50.log) |
+| 07 | Zone 2: Mid Ascent | **60.0°** | **+13.40** | `<= 0.25°` | **+64.29°** | **+4.29°** | +13.63 | +17.12 | `+0.33°` | [`moveto-20261102-164624-id5-hold525_p60.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-164624-id5-hold525_p60.log) |
+| 08 | Zone 2: Mid Ascent | **70.0°** | **+14.89** | `<= 0.30°` | **+74.64°** | **+4.64°** | +15.33 | +19.10 | `+0.33°` | [`moveto-20261102-164641-id5-hold525_p70.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-164641-id5-hold525_p70.log) |
+| 09 | Zone 2: Mid Ascent | **75.0°** | **+15.47** | `<= 0.30°` | **+79.99°** | **+4.99°** | +15.77 | +19.92 | `+0.33°` | [`moveto-20261102-164659-id5-hold525_p75.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-164659-id5-hold525_p75.log) |
+| 10 | Zone 3: Peak Gravity | **80.0°** | **+15.94** | `<= 0.30°` | **+85.16°** | **+5.16°** | +16.29 | +20.18 | `+0.33°` | [`moveto-20261102-164718-id5-hold525_p80.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-164718-id5-hold525_p80.log) |
+| 11 | Zone 3: Peak Gravity | **85.0°** | **+16.29** | `<= 0.35°` | **+90.67°** | **+5.67°** | +16.33 | +20.57 | `+0.33°` | [`moveto-20261102-164737-id5-hold525_p85.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-164737-id5-hold525_p85.log) |
+| 12 | Zone 3: Peak Gravity | **90.0°** | **+16.51** | `<= 0.35°` | **+95.35°** | **+5.35°** | +16.74 | +20.62 | `+0.33°` | [`moveto-20261102-164757-id5-hold525_p90.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-164757-id5-hold525_p90.log) |
+| 13 | Zone 3: Peak Gravity | **105.0°** | **+16.46** | `<= 0.35°` | **+110.55°** | **+5.55°** | +16.56 | +20.14 | `+0.33°` | [`moveto-20261102-164817-id5-hold525_p105.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-164817-id5-hold525_p105.log) |
+| 14 | Zone 4: Over-Center | **120.0°** | **+15.31** | `<= 0.30°` | **+125.91°** | **+5.91°** | +14.82 | +17.97 | `+0.33°` | [`moveto-20261102-164839-id5-hold525_p120.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-164839-id5-hold525_p120.log) |
+| 15 | Zone 4: Over-Center | **135.0°** | **+13.15** | `<= 0.25°` | **+140.27°** | **+5.27°** | +12.57 | +17.36 | `+0.33°` | [`moveto-20261102-164902-id5-hold525_p135.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-164902-id5-hold525_p135.log) |
+| 16 | Zone 4: Over-Center | **150.0°** | **+10.12** | `<= 0.25°` | **+154.46°** | **+4.46°** | +9.27 | +17.30 | `+0.33°` | [`moveto-20261102-164926-id5-hold525_p150.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-164926-id5-hold525_p150.log) |
+| 17 | Zone 4: Over-Center | **165.0°** | **+6.43** | `<= 0.20°` | **+167.82°** | **+2.82°** | +5.86 | +17.21 | `+0.33°` | [`moveto-20261102-164953-id5-hold525_p165.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-164953-id5-hold525_p165.log) |
+| 18 | Zone 4: Over-Center | **175.0°** | **+3.73** | `<= 0.20°` | **+176.67°** | **+1.67°** | +3.27 | +17.32 | `+0.33°` | [`moveto-20261102-165020-id5-hold525_p175.log`](file:///home/pranit/Documents/actuator_sdk_can_fd/ctc validtion logs/moveto-20261102-165020-id5-hold525_p175.log) |

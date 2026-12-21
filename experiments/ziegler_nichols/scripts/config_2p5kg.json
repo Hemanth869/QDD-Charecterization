@@ -1,0 +1,44 @@
+{
+  "weight_class": "2.5kg",
+  "payload_mass_kg": 2.50,
+  "payload_radius_m": 0.32,
+  "total_inertia_kgm2": 0.6808,
+  "test_angle_deg": 30.0,
+  "start_angle_deg": 0.0,
+  "tff_fixed_nm": 3.0,
+  "budget_nm": 0.0,
+  "budget_mode": "disabled_unleashed_step",
+  "optimization_focus": {
+    "optimize_kp": true,
+    "optimize_kd": true,
+    "optimize_rise_time": false,
+    "target_overshoot_pct": 2.0,
+    "max_steady_state_error_deg": 1.5,
+    "target_max_ringing_cycles": 1,
+    "max_standstill_torque_noise_nm": 0.25
+  },
+  "electrical_safety": {
+    "mcb_limit_amps": 16.0,
+    "safe_phase_current_limit_amps": 12.0,
+    "tau_impulse_limit_nm": 10.0,
+    "tau_hard_trip_nm": 15.0
+  },
+  "search_parameters": {
+    "kp_initial": 15.0,
+    "kp_step_coarse": 10.0,
+    "kp_step_fine": 2.5,
+    "kp_max_safe": 120.0,
+    "kd_initial": 0.0,
+    "kd_step_coarse": 0.50,
+    "kd_step_fine": 0.25,
+    "kd_firmware_max": 5.0,
+    "kd_noise_ceiling": 3.2
+  },
+  "sentinel_thresholds": {
+    "max_packet_interval_sec": 0.035,
+    "divergence_amplitude_ratio": 1.15,
+    "angle_min_deg": -10.0,
+    "angle_max_deg": 95.0,
+    "chatter_velocity_sign_reversals_window": 12
+  }
+}

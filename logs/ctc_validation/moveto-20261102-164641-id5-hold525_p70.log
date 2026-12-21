@@ -1,0 +1,607 @@
+# started : 2026-11-02 16:46:41 +0530
+# note    : hold525_p70
+# command : python3 applications/joitctrl.py --can fdb0 --id 5 --pos 70.0 --vel 0.0 --kp 25.0 --kd 2.00 --tff 14.89 --speed 20.0 --budget 18.0
+# columns : <elapsed h:mm:ss.mmm>  <stdout line>
+0:00:00.000  raw=05 80 b9 80 07 ff 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.01N·m  vbus=23.73V
+0:00:00.020  raw=05 80 d6 8b 28 19 79 00  pos=   +5.18°  vel= +224.8°/s ( +37.5rpm)  torque= +0.55N·m  vbus=23.73V
+0:00:00.041  raw=05 80 e1 81 2a 2c 78 00  pos=   +7.01°  vel=  +23.3°/s (  +3.9rpm)  torque=+12.08N·m  vbus=23.53V
+0:00:00.062  raw=05 80 e5 81 f9 ef 78 00  pos=   +7.68°  vel=  +39.7°/s (  +6.6rpm)  torque=+10.76N·m  vbus=23.53V
+0:00:00.083  raw=05 80 eb 82 c9 98 78 00  pos=   +8.68°  vel=  +56.0°/s (  +9.3rpm)  torque= +8.87N·m  vbus=23.53V
+0:00:00.105  raw=05 80 f4 83 a9 1e 78 00  pos=  +10.19°  vel=  +73.7°/s ( +12.3rpm)  torque= +6.22N·m  vbus=23.53V
+0:00:00.126  raw=05 80 ff 84 48 cd 78 00  pos=  +12.02°  vel=  +86.3°/s ( +14.4rpm)  torque= +4.46N·m  vbus=23.53V
+0:00:00.147  raw=05 81 0a 84 28 99 79 00  pos=  +13.86°  vel=  +83.7°/s ( +14.0rpm)  torque= +3.33N·m  vbus=23.73V
+0:00:00.169  raw=05 81 15 84 18 55 79 00  pos=  +15.70°  vel=  +82.5°/s ( +13.7rpm)  torque= +1.86N·m  vbus=23.73V
+0:00:00.190  raw=05 81 1f 84 18 20 79 00  pos=  +17.37°  vel=  +82.5°/s ( +13.7rpm)  torque= +0.71N·m  vbus=23.73V
+0:00:00.211  raw=05 81 29 83 68 12 79 00  pos=  +19.04°  vel=  +68.6°/s ( +11.4rpm)  torque= +0.40N·m  vbus=23.73V
+0:00:00.232  raw=05 81 30 82 a8 15 79 00  pos=  +20.21°  vel=  +53.5°/s (  +8.9rpm)  torque= +0.47N·m  vbus=23.73V
+0:00:00.253  raw=05 81 36 82 18 17 79 00  pos=  +21.21°  vel=  +42.2°/s (  +7.0rpm)  torque= +0.51N·m  vbus=23.73V
+0:00:00.274  raw=05 81 3b 81 d8 11 79 00  pos=  +22.04°  vel=  +37.1°/s (  +6.2rpm)  torque= +0.38N·m  vbus=23.73V
+0:00:00.294  raw=05 81 3f 81 88 0b 79 00  pos=  +22.71°  vel=  +30.9°/s (  +5.1rpm)  torque= +0.25N·m  vbus=23.73V
+0:00:00.315  raw=05 81 43 81 48 0c 79 00  pos=  +23.38°  vel=  +25.8°/s (  +4.3rpm)  torque= +0.27N·m  vbus=23.73V
+0:00:00.336  raw=05 81 46 81 08 14 79 00  pos=  +23.88°  vel=  +20.8°/s (  +3.5rpm)  torque= +0.45N·m  vbus=23.73V
+0:00:00.357  raw=05 81 49 80 e8 0a 79 00  pos=  +24.38°  vel=  +18.3°/s (  +3.0rpm)  torque= +0.23N·m  vbus=23.73V
+0:00:00.378  raw=05 81 4b 80 d8 11 79 00  pos=  +24.71°  vel=  +17.0°/s (  +2.8rpm)  torque= +0.38N·m  vbus=23.73V
+0:00:00.399  raw=05 81 4d 80 a8 1b 79 00  pos=  +25.05°  vel=  +13.2°/s (  +2.2rpm)  torque= +0.60N·m  vbus=23.73V
+0:00:00.420  raw=05 81 4e 80 68 26 79 00  pos=  +25.22°  vel=   +8.2°/s (  +1.4rpm)  torque= +0.84N·m  vbus=23.73V
+0:00:00.443  raw=05 81 50 80 38 31 79 00  pos=  +25.55°  vel=   +4.4°/s (  +0.7rpm)  torque= +1.07N·m  vbus=23.73V
+0:00:00.463  raw=05 81 51 80 b8 25 79 00  pos=  +25.72°  vel=  +14.5°/s (  +2.4rpm)  torque= +0.81N·m  vbus=23.73V
+0:00:00.484  raw=05 81 50 7f 18 7e 79 00  pos=  +25.55°  vel=  -18.3°/s (  -3.0rpm)  torque= +2.75N·m  vbus=23.73V
+0:00:00.505  raw=05 81 4d 7d f8 f5 79 00  pos=  +25.05°  vel=  -40.9°/s (  -6.8rpm)  torque= +5.33N·m  vbus=23.73V
+0:00:00.526  raw=05 81 48 7e 09 14 79 00  pos=  +24.21°  vel=  -39.7°/s (  -6.6rpm)  torque= +6.00N·m  vbus=23.73V
+0:00:00.548  raw=05 81 44 7e 49 2d 79 00  pos=  +23.55°  vel=  -34.6°/s (  -5.8rpm)  torque= +6.55N·m  vbus=23.73V
+0:00:00.570  raw=05 81 40 7e a9 3b 79 00  pos=  +22.88°  vel=  -27.1°/s (  -4.5rpm)  torque= +6.85N·m  vbus=23.73V
+0:00:00.591  raw=05 81 3d 7f 19 43 79 00  pos=  +22.38°  vel=  -18.3°/s (  -3.0rpm)  torque= +7.02N·m  vbus=23.73V
+0:00:00.611  raw=05 81 3b 7f 89 43 79 00  pos=  +22.04°  vel=   -9.4°/s (  -1.6rpm)  torque= +7.02N·m  vbus=23.73V
+0:00:00.632  raw=05 81 3a 7f b9 46 79 00  pos=  +21.88°  vel=   -5.7°/s (  -0.9rpm)  torque= +7.09N·m  vbus=23.73V
+0:00:00.653  raw=05 81 3a 80 19 44 79 00  pos=  +21.88°  vel=   +1.9°/s (  +0.3rpm)  torque= +7.05N·m  vbus=23.73V
+0:00:00.674  raw=05 81 3b 80 89 36 79 00  pos=  +22.04°  vel=  +10.7°/s (  +1.8rpm)  torque= +6.74N·m  vbus=23.73V
+0:00:00.695  raw=05 81 3d 80 b9 2d 78 00  pos=  +22.38°  vel=  +14.5°/s (  +2.4rpm)  torque= +6.55N·m  vbus=23.53V
+0:00:00.716  raw=05 81 3f 80 f9 1f 79 00  pos=  +22.71°  vel=  +19.5°/s (  +3.3rpm)  torque= +6.24N·m  vbus=23.73V
+0:00:00.737  raw=05 81 42 81 29 14 79 00  pos=  +23.21°  vel=  +23.3°/s (  +3.9rpm)  torque= +6.00N·m  vbus=23.73V
+0:00:00.758  raw=05 81 45 81 69 04 79 00  pos=  +23.71°  vel=  +28.3°/s (  +4.7rpm)  torque= +5.66N·m  vbus=23.73V
+0:00:00.779  raw=05 81 49 81 68 f6 79 00  pos=  +24.38°  vel=  +28.3°/s (  +4.7rpm)  torque= +5.35N·m  vbus=23.73V
+0:00:00.800  raw=05 81 4d 81 58 f5 79 00  pos=  +25.05°  vel=  +27.1°/s (  +4.5rpm)  torque= +5.33N·m  vbus=23.73V
+0:00:00.821  raw=05 81 50 81 78 ea 79 00  pos=  +25.55°  vel=  +29.6°/s (  +4.9rpm)  torque= +5.09N·m  vbus=23.73V
+0:00:00.843  raw=05 81 54 81 88 da 79 00  pos=  +26.22°  vel=  +30.9°/s (  +5.1rpm)  torque= +4.74N·m  vbus=23.73V
+0:00:00.863  raw=05 81 58 81 58 e2 79 00  pos=  +26.88°  vel=  +27.1°/s (  +4.5rpm)  torque= +4.92N·m  vbus=23.73V
+0:00:00.884  raw=05 81 5c 81 58 e2 79 00  pos=  +27.55°  vel=  +27.1°/s (  +4.5rpm)  torque= +4.92N·m  vbus=23.73V
+0:00:00.905  raw=05 81 5f 81 48 e0 79 00  pos=  +28.05°  vel=  +25.8°/s (  +4.3rpm)  torque= +4.87N·m  vbus=23.73V
+0:00:00.927  raw=05 81 62 81 08 e4 78 00  pos=  +28.55°  vel=  +20.8°/s (  +3.5rpm)  torque= +4.96N·m  vbus=23.53V
+0:00:00.948  raw=05 81 65 81 38 e5 79 00  pos=  +29.06°  vel=  +24.6°/s (  +4.1rpm)  torque= +4.98N·m  vbus=23.73V
+0:00:00.968  raw=05 81 68 81 08 f9 79 00  pos=  +29.56°  vel=  +20.8°/s (  +3.5rpm)  torque= +5.42N·m  vbus=23.73V
+0:00:00.989  raw=05 81 6b 80 e8 f9 79 00  pos=  +30.06°  vel=  +18.3°/s (  +3.0rpm)  torque= +5.42N·m  vbus=23.73V
+0:00:01.010  raw=05 81 6d 80 f9 0a 79 00  pos=  +30.39°  vel=  +19.5°/s (  +3.3rpm)  torque= +5.79N·m  vbus=23.73V
+0:00:01.031  raw=05 81 6f 80 c9 16 79 00  pos=  +30.73°  vel=  +15.7°/s (  +2.6rpm)  torque= +6.05N·m  vbus=23.73V
+0:00:01.053  raw=05 81 71 80 a9 15 79 00  pos=  +31.06°  vel=  +13.2°/s (  +2.2rpm)  torque= +6.03N·m  vbus=23.73V
+0:00:01.075  raw=05 81 73 80 d9 27 79 00  pos=  +31.39°  vel=  +17.0°/s (  +2.8rpm)  torque= +6.42N·m  vbus=23.73V
+0:00:01.097  raw=05 81 75 80 a9 36 78 00  pos=  +31.73°  vel=  +13.2°/s (  +2.2rpm)  torque= +6.74N·m  vbus=23.53V
+0:00:01.118  raw=05 81 77 80 b9 41 79 00  pos=  +32.06°  vel=  +14.5°/s (  +2.4rpm)  torque= +6.98N·m  vbus=23.73V
+0:00:01.140  raw=05 81 79 80 d9 48 79 00  pos=  +32.40°  vel=  +17.0°/s (  +2.8rpm)  torque= +7.13N·m  vbus=23.73V
+0:00:01.161  raw=05 81 7b 80 b9 4b 78 00  pos=  +32.73°  vel=  +14.5°/s (  +2.4rpm)  torque= +7.20N·m  vbus=23.53V
+0:00:01.182  raw=05 81 7d 80 d9 55 78 00  pos=  +33.06°  vel=  +17.0°/s (  +2.8rpm)  torque= +7.42N·m  vbus=23.53V
+0:00:01.202  raw=05 81 7f 80 f9 5a 79 00  pos=  +33.40°  vel=  +19.5°/s (  +3.3rpm)  torque= +7.52N·m  vbus=23.73V
+0:00:01.224  raw=05 81 81 80 d9 64 78 00  pos=  +33.73°  vel=  +17.0°/s (  +2.8rpm)  torque= +7.74N·m  vbus=23.53V
+0:00:01.245  raw=05 81 84 80 e9 6c 78 00  pos=  +34.23°  vel=  +18.3°/s (  +3.0rpm)  torque= +7.91N·m  vbus=23.53V
+0:00:01.266  raw=05 81 86 81 09 68 78 00  pos=  +34.57°  vel=  +20.8°/s (  +3.5rpm)  torque= +7.83N·m  vbus=23.53V
+0:00:01.287  raw=05 81 89 81 19 6b 79 00  pos=  +35.07°  vel=  +22.0°/s (  +3.7rpm)  torque= +7.89N·m  vbus=23.73V
+0:00:01.307  raw=05 81 8c 80 f9 7b 78 00  pos=  +35.57°  vel=  +19.5°/s (  +3.3rpm)  torque= +8.24N·m  vbus=23.53V
+0:00:01.328  raw=05 81 8e 81 19 7b 79 00  pos=  +35.90°  vel=  +22.0°/s (  +3.7rpm)  torque= +8.24N·m  vbus=23.73V
+0:00:01.350  raw=05 81 91 81 19 79 78 00  pos=  +36.40°  vel=  +22.0°/s (  +3.7rpm)  torque= +8.20N·m  vbus=23.53V
+0:00:01.372  raw=05 81 95 81 39 7c 78 00  pos=  +37.07°  vel=  +24.6°/s (  +4.1rpm)  torque= +8.26N·m  vbus=23.53V
+0:00:01.394  raw=05 81 98 81 19 82 78 00  pos=  +37.57°  vel=  +22.0°/s (  +3.7rpm)  torque= +8.39N·m  vbus=23.53V
+0:00:01.416  raw=05 81 9b 81 39 8b 79 00  pos=  +38.07°  vel=  +24.6°/s (  +4.1rpm)  torque= +8.59N·m  vbus=23.73V
+0:00:01.437  raw=05 81 9e 81 69 7c 78 00  pos=  +38.57°  vel=  +28.3°/s (  +4.7rpm)  torque= +8.26N·m  vbus=23.53V
+0:00:01.458  raw=05 81 a1 81 29 8f 79 00  pos=  +39.07°  vel=  +23.3°/s (  +3.9rpm)  torque= +8.67N·m  vbus=23.73V
+0:00:01.479  raw=05 81 a5 81 49 85 78 00  pos=  +39.74°  vel=  +25.8°/s (  +4.3rpm)  torque= +8.46N·m  vbus=23.53V
+0:00:01.499  raw=05 81 a8 81 59 97 78 00  pos=  +40.24°  vel=  +27.1°/s (  +4.5rpm)  torque= +8.85N·m  vbus=23.53V
+0:00:01.520  raw=05 81 ab 81 39 92 78 00  pos=  +40.74°  vel=  +24.6°/s (  +4.1rpm)  torque= +8.74N·m  vbus=23.53V
+0:00:01.541  raw=05 81 ae 81 49 a0 78 00  pos=  +41.25°  vel=  +25.8°/s (  +4.3rpm)  torque= +9.04N·m  vbus=23.53V
+0:00:01.562  raw=05 81 b1 81 49 a3 78 00  pos=  +41.75°  vel=  +25.8°/s (  +4.3rpm)  torque= +9.11N·m  vbus=23.53V
+0:00:01.583  raw=05 81 b4 81 39 a7 78 00  pos=  +42.25°  vel=  +24.6°/s (  +4.1rpm)  torque= +9.20N·m  vbus=23.53V
+0:00:01.604  raw=05 81 b8 81 29 ab 78 00  pos=  +42.92°  vel=  +23.3°/s (  +3.9rpm)  torque= +9.28N·m  vbus=23.53V
+0:00:01.624  raw=05 81 bb 81 49 ad 78 00  pos=  +43.42°  vel=  +25.8°/s (  +4.3rpm)  torque= +9.33N·m  vbus=23.53V
+0:00:01.646  raw=05 81 be 81 29 b7 78 00  pos=  +43.92°  vel=  +23.3°/s (  +3.9rpm)  torque= +9.54N·m  vbus=23.53V
+0:00:01.668  raw=05 81 c1 81 09 be 78 00  pos=  +44.42°  vel=  +20.8°/s (  +3.5rpm)  torque= +9.70N·m  vbus=23.53V
+0:00:01.689  raw=05 81 c4 81 09 c6 78 00  pos=  +44.92°  vel=  +20.8°/s (  +3.5rpm)  torque= +9.87N·m  vbus=23.53V
+0:00:01.710  raw=05 81 c7 81 29 cd 78 00  pos=  +45.42°  vel=  +23.3°/s (  +3.9rpm)  torque=+10.02N·m  vbus=23.53V
+0:00:01.731  raw=05 81 ca 81 29 d3 78 00  pos=  +45.92°  vel=  +23.3°/s (  +3.9rpm)  torque=+10.15N·m  vbus=23.53V
+0:00:01.751  raw=05 81 cd 81 19 d4 78 00  pos=  +46.42°  vel=  +22.0°/s (  +3.7rpm)  torque=+10.17N·m  vbus=23.53V
+0:00:01.773  raw=05 81 d0 81 39 e5 78 00  pos=  +46.92°  vel=  +24.6°/s (  +4.1rpm)  torque=+10.54N·m  vbus=23.53V
+0:00:01.794  raw=05 81 d3 81 09 e6 78 00  pos=  +47.42°  vel=  +20.8°/s (  +3.5rpm)  torque=+10.56N·m  vbus=23.53V
+0:00:01.815  raw=05 81 d6 81 29 f1 78 00  pos=  +47.93°  vel=  +23.3°/s (  +3.9rpm)  torque=+10.80N·m  vbus=23.53V
+0:00:01.836  raw=05 81 d9 81 59 ee 78 00  pos=  +48.43°  vel=  +27.1°/s (  +4.5rpm)  torque=+10.74N·m  vbus=23.53V
+0:00:01.857  raw=05 81 dc 81 19 fb 78 00  pos=  +48.93°  vel=  +22.0°/s (  +3.7rpm)  torque=+11.02N·m  vbus=23.53V
+0:00:01.879  raw=05 81 df 81 39 f8 78 00  pos=  +49.43°  vel=  +24.6°/s (  +4.1rpm)  torque=+10.95N·m  vbus=23.53V
+0:00:01.900  raw=05 81 e2 81 3a 00 78 00  pos=  +49.93°  vel=  +24.6°/s (  +4.1rpm)  torque=+11.13N·m  vbus=23.53V
+0:00:01.921  raw=05 81 e5 81 2a 04 78 00  pos=  +50.43°  vel=  +23.3°/s (  +3.9rpm)  torque=+11.22N·m  vbus=23.53V
+0:00:01.943  raw=05 81 e9 81 5a 07 78 00  pos=  +51.10°  vel=  +27.1°/s (  +4.5rpm)  torque=+11.28N·m  vbus=23.53V
+0:00:01.965  raw=05 81 ec 81 3a 10 78 00  pos=  +51.60°  vel=  +24.6°/s (  +4.1rpm)  torque=+11.48N·m  vbus=23.53V
+0:00:01.986  raw=05 81 ef 81 1a 0c 78 00  pos=  +52.10°  vel=  +22.0°/s (  +3.7rpm)  torque=+11.39N·m  vbus=23.53V
+0:00:02.007  raw=05 81 f2 81 1a 18 78 00  pos=  +52.60°  vel=  +22.0°/s (  +3.7rpm)  torque=+11.65N·m  vbus=23.53V
+0:00:02.028  raw=05 81 f5 81 5a 11 78 00  pos=  +53.10°  vel=  +27.1°/s (  +4.5rpm)  torque=+11.50N·m  vbus=23.53V
+0:00:02.051  raw=05 81 f8 81 0a 21 78 00  pos=  +53.60°  vel=  +20.8°/s (  +3.5rpm)  torque=+11.85N·m  vbus=23.53V
+0:00:02.073  raw=05 81 fc 81 3a 23 78 00  pos=  +54.27°  vel=  +24.6°/s (  +4.1rpm)  torque=+11.89N·m  vbus=23.53V
+0:00:02.094  raw=05 81 ff 81 4a 29 78 00  pos=  +54.77°  vel=  +25.8°/s (  +4.3rpm)  torque=+12.02N·m  vbus=23.53V
+0:00:02.116  raw=05 82 02 81 0a 2b 78 00  pos=  +55.27°  vel=  +20.8°/s (  +3.5rpm)  torque=+12.06N·m  vbus=23.53V
+0:00:02.138  raw=05 82 05 81 1a 35 78 00  pos=  +55.77°  vel=  +22.0°/s (  +3.7rpm)  torque=+12.28N·m  vbus=23.53V
+0:00:02.159  raw=05 82 08 81 1a 37 78 00  pos=  +56.27°  vel=  +22.0°/s (  +3.7rpm)  torque=+12.32N·m  vbus=23.53V
+0:00:02.181  raw=05 82 0b 81 1a 3e 78 00  pos=  +56.78°  vel=  +22.0°/s (  +3.7rpm)  torque=+12.47N·m  vbus=23.53V
+0:00:02.202  raw=05 82 0e 81 3a 4e 78 00  pos=  +57.28°  vel=  +24.6°/s (  +4.1rpm)  torque=+12.82N·m  vbus=23.53V
+0:00:02.224  raw=05 82 10 80 fa 4c 78 00  pos=  +57.61°  vel=  +19.5°/s (  +3.3rpm)  torque=+12.78N·m  vbus=23.53V
+0:00:02.245  raw=05 82 13 81 4a 51 78 00  pos=  +58.11°  vel=  +25.8°/s (  +4.3rpm)  torque=+12.89N·m  vbus=23.53V
+0:00:02.267  raw=05 82 16 80 ea 52 78 00  pos=  +58.61°  vel=  +18.3°/s (  +3.0rpm)  torque=+12.91N·m  vbus=23.53V
+0:00:02.288  raw=05 82 19 81 2a 60 78 00  pos=  +59.11°  vel=  +23.3°/s (  +3.9rpm)  torque=+13.21N·m  vbus=23.53V
+0:00:02.309  raw=05 82 1b 80 ea 5e 78 00  pos=  +59.45°  vel=  +18.3°/s (  +3.0rpm)  torque=+13.17N·m  vbus=23.53V
+0:00:02.331  raw=05 82 1e 80 fa 5e 78 00  pos=  +59.95°  vel=  +19.5°/s (  +3.3rpm)  torque=+13.17N·m  vbus=23.53V
+0:00:02.352  raw=05 82 21 81 2a 5f 78 00  pos=  +60.45°  vel=  +23.3°/s (  +3.9rpm)  torque=+13.19N·m  vbus=23.53V
+0:00:02.374  raw=05 82 24 80 da 68 78 00  pos=  +60.95°  vel=  +17.0°/s (  +2.8rpm)  torque=+13.39N·m  vbus=23.53V
+0:00:02.395  raw=05 82 26 81 0a 77 78 00  pos=  +61.28°  vel=  +20.8°/s (  +3.5rpm)  torque=+13.71N·m  vbus=23.53V
+0:00:02.416  raw=05 82 29 80 fa 70 78 00  pos=  +61.79°  vel=  +19.5°/s (  +3.3rpm)  torque=+13.56N·m  vbus=23.53V
+0:00:02.437  raw=05 82 2b 80 da 72 78 00  pos=  +62.12°  vel=  +17.0°/s (  +2.8rpm)  torque=+13.60N·m  vbus=23.53V
+0:00:02.458  raw=05 82 2e 81 1a 7d 77 00  pos=  +62.62°  vel=  +22.0°/s (  +3.7rpm)  torque=+13.84N·m  vbus=23.33V
+0:00:02.479  raw=05 82 31 80 ea 82 78 00  pos=  +63.12°  vel=  +18.3°/s (  +3.0rpm)  torque=+13.95N·m  vbus=23.53V
+0:00:02.500  raw=05 82 33 81 3a 71 78 00  pos=  +63.46°  vel=  +24.6°/s (  +4.1rpm)  torque=+13.58N·m  vbus=23.53V
+0:00:02.522  raw=05 82 36 80 ea 7d 78 00  pos=  +63.96°  vel=  +18.3°/s (  +3.0rpm)  torque=+13.84N·m  vbus=23.53V
+0:00:02.543  raw=05 82 39 81 0a 79 78 00  pos=  +64.46°  vel=  +20.8°/s (  +3.5rpm)  torque=+13.76N·m  vbus=23.53V
+0:00:02.564  raw=05 82 3c 81 2a 7e 78 00  pos=  +64.96°  vel=  +23.3°/s (  +3.9rpm)  torque=+13.86N·m  vbus=23.53V
+0:00:02.585  raw=05 82 3e 80 fa 80 78 00  pos=  +65.29°  vel=  +19.5°/s (  +3.3rpm)  torque=+13.91N·m  vbus=23.53V
+0:00:02.606  raw=05 82 41 81 0a 7e 78 00  pos=  +65.79°  vel=  +20.8°/s (  +3.5rpm)  torque=+13.86N·m  vbus=23.53V
+0:00:02.627  raw=05 82 43 81 1a 88 78 00  pos=  +66.13°  vel=  +22.0°/s (  +3.7rpm)  torque=+14.08N·m  vbus=23.53V
+0:00:02.649  raw=05 82 46 80 da 8b 78 00  pos=  +66.63°  vel=  +17.0°/s (  +2.8rpm)  torque=+14.15N·m  vbus=23.53V
+0:00:02.671  raw=05 82 48 80 ca 87 78 00  pos=  +66.96°  vel=  +15.7°/s (  +2.6rpm)  torque=+14.06N·m  vbus=23.53V
+0:00:02.692  raw=05 82 4b 81 1a 8b 78 00  pos=  +67.46°  vel=  +22.0°/s (  +3.7rpm)  torque=+14.15N·m  vbus=23.53V
+0:00:02.714  [hold] arrived at +67.80° after 2.71s — holding 3s
+0:00:02.714  raw=05 82 4d 80 aa 88 78 00  pos=  +67.80°  vel=  +13.2°/s (  +2.2rpm)  torque=+14.08N·m  vbus=23.53V
+0:00:02.735  raw=05 82 4f 80 ea 8f 77 00  pos=  +68.13°  vel=  +18.3°/s (  +3.0rpm)  torque=+14.23N·m  vbus=23.33V
+0:00:02.755  raw=05 82 51 80 ba 99 78 00  pos=  +68.46°  vel=  +14.5°/s (  +2.4rpm)  torque=+14.45N·m  vbus=23.53V
+0:00:02.776  raw=05 82 53 80 aa 91 78 00  pos=  +68.80°  vel=  +13.2°/s (  +2.2rpm)  torque=+14.28N·m  vbus=23.53V
+0:00:02.797  raw=05 82 55 80 aa 93 78 00  pos=  +69.13°  vel=  +13.2°/s (  +2.2rpm)  torque=+14.32N·m  vbus=23.53V
+0:00:02.818  raw=05 82 57 80 9a 96 78 00  pos=  +69.47°  vel=  +12.0°/s (  +2.0rpm)  torque=+14.39N·m  vbus=23.53V
+0:00:02.839  raw=05 82 59 80 7a 9c 78 00  pos=  +69.80°  vel=   +9.4°/s (  +1.6rpm)  torque=+14.52N·m  vbus=23.53V
+0:00:02.861  raw=05 82 5b 80 9a a9 78 00  pos=  +70.13°  vel=  +12.0°/s (  +2.0rpm)  torque=+14.80N·m  vbus=23.53V
+0:00:02.882  raw=05 82 5c 80 ba a4 78 00  pos=  +70.30°  vel=  +14.5°/s (  +2.4rpm)  torque=+14.69N·m  vbus=23.53V
+0:00:02.904  raw=05 82 5e 80 ba a8 78 00  pos=  +70.64°  vel=  +14.5°/s (  +2.4rpm)  torque=+14.78N·m  vbus=23.53V
+0:00:02.926  raw=05 82 60 80 5a b3 78 00  pos=  +70.97°  vel=   +6.9°/s (  +1.2rpm)  torque=+15.02N·m  vbus=23.53V
+0:00:02.947  raw=05 82 61 80 ba a3 78 00  pos=  +71.14°  vel=  +14.5°/s (  +2.4rpm)  torque=+14.67N·m  vbus=23.53V
+0:00:02.969  raw=05 82 63 80 aa a7 78 00  pos=  +71.47°  vel=  +13.2°/s (  +2.2rpm)  torque=+14.75N·m  vbus=23.53V
+0:00:02.991  raw=05 82 64 80 6a b6 78 00  pos=  +71.64°  vel=   +8.2°/s (  +1.4rpm)  torque=+15.08N·m  vbus=23.53V
+0:00:03.012  raw=05 82 66 80 aa aa 78 00  pos=  +71.97°  vel=  +13.2°/s (  +2.2rpm)  torque=+14.82N·m  vbus=23.53V
+0:00:03.033  raw=05 82 67 80 5a aa 78 00  pos=  +72.14°  vel=   +6.9°/s (  +1.2rpm)  torque=+14.82N·m  vbus=23.53V
+0:00:03.054  raw=05 82 69 80 ba b2 78 00  pos=  +72.47°  vel=  +14.5°/s (  +2.4rpm)  torque=+14.99N·m  vbus=23.53V
+0:00:03.075  raw=05 82 6a 80 4a b8 78 00  pos=  +72.64°  vel=   +5.7°/s (  +0.9rpm)  torque=+15.12N·m  vbus=23.53V
+0:00:03.097  raw=05 82 6b 80 5a bd 78 00  pos=  +72.81°  vel=   +6.9°/s (  +1.2rpm)  torque=+15.23N·m  vbus=23.53V
+0:00:03.118  raw=05 82 6c 80 4a c1 78 00  pos=  +72.97°  vel=   +5.7°/s (  +0.9rpm)  torque=+15.32N·m  vbus=23.53V
+0:00:03.139  raw=05 82 6d 80 2a ba 78 00  pos=  +73.14°  vel=   +3.1°/s (  +0.5rpm)  torque=+15.17N·m  vbus=23.53V
+0:00:03.161  raw=05 82 6d 80 2a c6 77 00  pos=  +73.14°  vel=   +3.1°/s (  +0.5rpm)  torque=+15.43N·m  vbus=23.33V
+0:00:03.182  raw=05 82 6e 80 6a be 78 00  pos=  +73.31°  vel=   +8.2°/s (  +1.4rpm)  torque=+15.25N·m  vbus=23.53V
+0:00:03.204  raw=05 82 6f 80 5a c0 78 00  pos=  +73.47°  vel=   +6.9°/s (  +1.2rpm)  torque=+15.30N·m  vbus=23.53V
+0:00:03.225  raw=05 82 70 80 5a bc 78 00  pos=  +73.64°  vel=   +6.9°/s (  +1.2rpm)  torque=+15.21N·m  vbus=23.53V
+0:00:03.246  raw=05 82 71 80 3a cd 78 00  pos=  +73.81°  vel=   +4.4°/s (  +0.7rpm)  torque=+15.58N·m  vbus=23.53V
+0:00:03.267  raw=05 82 71 80 3a c4 78 00  pos=  +73.81°  vel=   +4.4°/s (  +0.7rpm)  torque=+15.38N·m  vbus=23.53V
+0:00:03.288  raw=05 82 72 80 4a c5 77 00  pos=  +73.98°  vel=   +5.7°/s (  +0.9rpm)  torque=+15.41N·m  vbus=23.33V
+0:00:03.309  raw=05 82 73 80 3a bc 78 00  pos=  +74.14°  vel=   +4.4°/s (  +0.7rpm)  torque=+15.21N·m  vbus=23.53V
+0:00:03.330  raw=05 82 73 80 3a c5 78 00  pos=  +74.14°  vel=   +4.4°/s (  +0.7rpm)  torque=+15.41N·m  vbus=23.53V
+0:00:03.350  raw=05 82 74 80 3a c1 78 00  pos=  +74.31°  vel=   +4.4°/s (  +0.7rpm)  torque=+15.32N·m  vbus=23.53V
+0:00:03.371  raw=05 82 75 80 4a b5 78 00  pos=  +74.48°  vel=   +5.7°/s (  +0.9rpm)  torque=+15.06N·m  vbus=23.53V
+0:00:03.392  raw=05 82 75 80 1a bd 78 00  pos=  +74.48°  vel=   +1.9°/s (  +0.3rpm)  torque=+15.23N·m  vbus=23.53V
+0:00:03.413  raw=05 82 76 80 1a bf 78 00  pos=  +74.64°  vel=   +1.9°/s (  +0.3rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:03.434  raw=05 82 76 80 1a bc 78 00  pos=  +74.64°  vel=   +1.9°/s (  +0.3rpm)  torque=+15.21N·m  vbus=23.53V
+0:00:03.455  raw=05 82 76 7f fa ba 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.17N·m  vbus=23.53V
+0:00:03.476  raw=05 82 76 7f fa c7 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.45N·m  vbus=23.53V
+0:00:03.497  raw=05 82 76 80 0a bf 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:03.519  raw=05 82 76 7f fa c4 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.38N·m  vbus=23.53V
+0:00:03.540  raw=05 82 76 7f ea c1 78 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.32N·m  vbus=23.53V
+0:00:03.561  raw=05 82 76 80 0a c1 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.32N·m  vbus=23.53V
+0:00:03.582  raw=05 82 76 7f ea c1 78 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.32N·m  vbus=23.53V
+0:00:03.602  raw=05 82 76 7f fa c4 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.38N·m  vbus=23.53V
+0:00:03.623  raw=05 82 76 7f fa c7 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.45N·m  vbus=23.53V
+0:00:03.644  raw=05 82 76 7f fa c1 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.32N·m  vbus=23.53V
+0:00:03.666  raw=05 82 76 7f fa bd 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.23N·m  vbus=23.53V
+0:00:03.687  raw=05 82 76 7f fa c5 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.41N·m  vbus=23.53V
+0:00:03.708  raw=05 82 76 7f ea c3 78 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.36N·m  vbus=23.53V
+0:00:03.730  raw=05 82 76 80 0a c2 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.34N·m  vbus=23.53V
+0:00:03.751  raw=05 82 76 7f fa c0 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.30N·m  vbus=23.53V
+0:00:03.773  raw=05 82 76 7f ea c2 77 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.34N·m  vbus=23.33V
+0:00:03.794  raw=05 82 76 80 0a c1 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.32N·m  vbus=23.53V
+0:00:03.816  raw=05 82 76 7f ea c1 78 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.32N·m  vbus=23.53V
+0:00:03.838  raw=05 82 76 7f fa c2 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.34N·m  vbus=23.53V
+0:00:03.859  raw=05 82 76 7f ea c3 78 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.36N·m  vbus=23.53V
+0:00:03.880  raw=05 82 76 7f fa be 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.25N·m  vbus=23.53V
+0:00:03.902  raw=05 82 76 80 0a bf 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:03.923  raw=05 82 76 80 0a c3 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.36N·m  vbus=23.53V
+0:00:03.944  raw=05 82 76 7f fa c1 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.32N·m  vbus=23.53V
+0:00:03.965  raw=05 82 76 7f fa c2 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.34N·m  vbus=23.53V
+0:00:03.986  raw=05 82 76 7f fa c5 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.41N·m  vbus=23.53V
+0:00:04.007  raw=05 82 76 7f fa c2 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.34N·m  vbus=23.53V
+0:00:04.028  raw=05 82 76 7f fa c4 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.38N·m  vbus=23.53V
+0:00:04.050  raw=05 82 76 7f ea bf 78 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:04.072  raw=05 82 76 7f fa c4 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.38N·m  vbus=23.53V
+0:00:04.093  raw=05 82 76 7f ea c3 78 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.36N·m  vbus=23.53V
+0:00:04.115  raw=05 82 76 7f fa c2 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.34N·m  vbus=23.53V
+0:00:04.135  raw=05 82 76 7f fa bf 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:04.156  raw=05 82 76 80 0a c4 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.38N·m  vbus=23.53V
+0:00:04.178  raw=05 82 76 7f fa c4 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.38N·m  vbus=23.53V
+0:00:04.199  raw=05 82 76 7f fa c5 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.41N·m  vbus=23.53V
+0:00:04.221  raw=05 82 76 7f fa c5 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.41N·m  vbus=23.53V
+0:00:04.242  raw=05 82 76 7f fa c4 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.38N·m  vbus=23.53V
+0:00:04.263  raw=05 82 76 7f fa c4 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.38N·m  vbus=23.53V
+0:00:04.285  raw=05 82 76 80 0a be 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.25N·m  vbus=23.53V
+0:00:04.307  raw=05 82 76 80 0a c4 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.38N·m  vbus=23.53V
+0:00:04.328  raw=05 82 76 7f fa bf 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:04.349  raw=05 82 76 7f fa bf 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:04.369  raw=05 82 76 7f fa be 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.25N·m  vbus=23.53V
+0:00:04.390  raw=05 82 76 80 0a be 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.25N·m  vbus=23.53V
+0:00:04.411  raw=05 82 76 7f fa c6 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.43N·m  vbus=23.53V
+0:00:04.432  raw=05 82 76 7f fa bf 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:04.453  raw=05 82 76 7f fa c2 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.34N·m  vbus=23.53V
+0:00:04.474  raw=05 82 76 7f ea c0 78 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.30N·m  vbus=23.53V
+0:00:04.495  raw=05 82 76 7f fa bf 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:04.517  raw=05 82 76 7f ea c2 78 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.34N·m  vbus=23.53V
+0:00:04.538  raw=05 82 76 7f fa c0 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.30N·m  vbus=23.53V
+0:00:04.559  raw=05 82 76 7f ea c8 78 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.47N·m  vbus=23.53V
+0:00:04.580  raw=05 82 76 7f fa be 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.25N·m  vbus=23.53V
+0:00:04.601  raw=05 82 76 7f fa bf 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:04.622  raw=05 82 76 7f fa bf 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:04.643  raw=05 82 76 7f fa c3 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.36N·m  vbus=23.53V
+0:00:04.664  raw=05 82 76 7f ea c3 78 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.36N·m  vbus=23.53V
+0:00:04.685  raw=05 82 76 80 0a c1 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.32N·m  vbus=23.53V
+0:00:04.706  raw=05 82 76 7f fa c2 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.34N·m  vbus=23.53V
+0:00:04.727  raw=05 82 76 80 0a c4 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.38N·m  vbus=23.53V
+0:00:04.748  raw=05 82 76 7f fa c0 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.30N·m  vbus=23.53V
+0:00:04.769  raw=05 82 76 7f fa bf 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:04.790  raw=05 82 76 7f fa c4 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.38N·m  vbus=23.53V
+0:00:04.811  raw=05 82 76 7f fa c4 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.38N·m  vbus=23.53V
+0:00:04.832  raw=05 82 76 7f fa bf 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:04.853  raw=05 82 76 7f fa bf 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:04.874  raw=05 82 76 7f ea c3 78 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.36N·m  vbus=23.53V
+0:00:04.895  raw=05 82 76 7f fa bf 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:04.916  raw=05 82 76 7f fa c0 77 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.30N·m  vbus=23.33V
+0:00:04.936  raw=05 82 76 80 0a c3 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.36N·m  vbus=23.53V
+0:00:04.957  raw=05 82 76 7f fa c0 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.30N·m  vbus=23.53V
+0:00:04.978  raw=05 82 76 7f fa be 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.25N·m  vbus=23.53V
+0:00:04.999  raw=05 82 76 7f fa c3 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.36N·m  vbus=23.53V
+0:00:05.020  raw=05 82 76 7f ea c7 78 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.45N·m  vbus=23.53V
+0:00:05.041  raw=05 82 76 7f ea c3 78 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.36N·m  vbus=23.53V
+0:00:05.063  raw=05 82 76 7f fa b8 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.12N·m  vbus=23.53V
+0:00:05.084  raw=05 82 76 7f fa bf 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:05.105  raw=05 82 76 7f fa c0 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.30N·m  vbus=23.53V
+0:00:05.126  raw=05 82 76 7f fa c3 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.36N·m  vbus=23.53V
+0:00:05.146  raw=05 82 76 7f fa c3 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.36N·m  vbus=23.53V
+0:00:05.167  raw=05 82 76 7f fa bf 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:05.188  raw=05 82 76 7f fa c4 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.38N·m  vbus=23.53V
+0:00:05.209  raw=05 82 76 80 0a c5 77 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.41N·m  vbus=23.33V
+0:00:05.231  raw=05 82 76 80 0a bd 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.23N·m  vbus=23.53V
+0:00:05.253  raw=05 82 76 7f fa c0 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.30N·m  vbus=23.53V
+0:00:05.274  raw=05 82 76 7f fa c0 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.30N·m  vbus=23.53V
+0:00:05.295  raw=05 82 76 7f ea c2 78 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.34N·m  vbus=23.53V
+0:00:05.317  raw=05 82 76 80 0a c3 77 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.36N·m  vbus=23.33V
+0:00:05.339  raw=05 82 76 7f fa bf 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:05.360  raw=05 82 76 7f ea c5 78 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.41N·m  vbus=23.53V
+0:00:05.380  raw=05 82 76 7f fa c3 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.36N·m  vbus=23.53V
+0:00:05.402  raw=05 82 76 7f fa bf 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.28N·m  vbus=23.53V
+0:00:05.423  raw=05 82 76 7f ea c6 78 00  pos=  +74.64°  vel=   -1.9°/s (  -0.3rpm)  torque=+15.43N·m  vbus=23.53V
+0:00:05.444  raw=05 82 76 80 0a c4 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.38N·m  vbus=23.53V
+0:00:05.465  raw=05 82 76 80 0a c3 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.36N·m  vbus=23.53V
+0:00:05.485  raw=05 82 76 7f fa c5 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.41N·m  vbus=23.53V
+0:00:05.507  raw=05 82 76 7f fa c7 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.45N·m  vbus=23.53V
+0:00:05.528  raw=05 82 76 7f fa c8 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.47N·m  vbus=23.53V
+0:00:05.549  raw=05 82 76 7f fa be 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.25N·m  vbus=23.53V
+0:00:05.570  raw=05 82 76 7f fa c3 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.36N·m  vbus=23.53V
+0:00:05.591  raw=05 82 76 7f fa c0 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.30N·m  vbus=23.53V
+0:00:05.613  raw=05 82 76 7f fa c3 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.36N·m  vbus=23.53V
+0:00:05.635  raw=05 82 76 80 0a c1 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.32N·m  vbus=23.53V
+0:00:05.656  raw=05 82 76 80 0a c0 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.30N·m  vbus=23.53V
+0:00:05.678  raw=05 82 76 7f fa c0 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.30N·m  vbus=23.53V
+0:00:05.699  raw=05 82 76 80 0a c3 78 00  pos=  +74.64°  vel=   +0.6°/s (  +0.1rpm)  torque=+15.36N·m  vbus=23.53V
+0:00:05.721  [return] actuating motor to 0.0° home position from +74.64°...
+0:00:05.721  raw=05 82 76 7f fa c0 78 00  pos=  +74.64°  vel=   -0.6°/s (  -0.1rpm)  torque=+15.30N·m  vbus=23.53V
+0:00:05.742  raw=05 82 77 80 6b 6f 77 00  pos=  +74.81°  vel=   +8.2°/s (  +1.4rpm)  torque=+19.10N·m  vbus=23.33V
+0:00:05.763  raw=05 82 78 80 8b 55 77 00  pos=  +74.98°  vel=  +10.7°/s (  +1.8rpm)  torque=+18.53N·m  vbus=23.33V
+0:00:05.784  raw=05 82 7a 80 7b 3f 77 00  pos=  +75.31°  vel=   +9.4°/s (  +1.6rpm)  torque=+18.06N·m  vbus=23.33V
+0:00:05.805  raw=05 82 7d 80 db 1e 77 00  pos=  +75.81°  vel=  +17.0°/s (  +2.8rpm)  torque=+17.34N·m  vbus=23.33V
+0:00:05.827  raw=05 82 80 81 4a fd 77 00  pos=  +76.31°  vel=  +25.8°/s (  +4.3rpm)  torque=+16.62N·m  vbus=23.33V
+0:00:05.849  raw=05 82 83 81 3a de 77 00  pos=  +76.81°  vel=  +24.6°/s (  +4.1rpm)  torque=+15.95N·m  vbus=23.33V
+0:00:05.870  raw=05 82 86 81 2a ce 77 00  pos=  +77.31°  vel=  +23.3°/s (  +3.9rpm)  torque=+15.60N·m  vbus=23.33V
+0:00:05.891  raw=05 82 89 81 3a af 77 00  pos=  +77.82°  vel=  +24.6°/s (  +4.1rpm)  torque=+14.93N·m  vbus=23.33V
+0:00:05.912  raw=05 82 8c 81 1a a2 78 00  pos=  +78.32°  vel=  +22.0°/s (  +3.7rpm)  torque=+14.65N·m  vbus=23.53V
+0:00:05.933  raw=05 82 8e 80 fa 8f 78 00  pos=  +78.65°  vel=  +19.5°/s (  +3.3rpm)  torque=+14.23N·m  vbus=23.53V
+0:00:05.955  raw=05 82 91 80 ca 90 78 00  pos=  +79.15°  vel=  +15.7°/s (  +2.6rpm)  torque=+14.26N·m  vbus=23.53V
+0:00:05.976  raw=05 82 92 80 aa 84 78 00  pos=  +79.32°  vel=  +13.2°/s (  +2.2rpm)  torque=+13.99N·m  vbus=23.53V
+0:00:05.997  raw=05 82 94 80 5a 81 78 00  pos=  +79.65°  vel=   +6.9°/s (  +1.2rpm)  torque=+13.93N·m  vbus=23.53V
+0:00:06.019  raw=05 82 94 80 1a 83 78 00  pos=  +79.65°  vel=   +1.9°/s (  +0.3rpm)  torque=+13.97N·m  vbus=23.53V
+0:00:06.040  raw=05 82 94 7f fa 84 78 00  pos=  +79.65°  vel=   -0.6°/s (  -0.1rpm)  torque=+13.99N·m  vbus=23.53V
+0:00:06.061  raw=05 82 94 7f fa 7a 78 00  pos=  +79.65°  vel=   -0.6°/s (  -0.1rpm)  torque=+13.78N·m  vbus=23.53V
+0:00:06.083  raw=05 82 94 7f aa 82 78 00  pos=  +79.65°  vel=   -6.9°/s (  -1.2rpm)  torque=+13.95N·m  vbus=23.53V
+0:00:06.105  raw=05 82 93 7f 9a 86 78 00  pos=  +79.49°  vel=   -8.2°/s (  -1.4rpm)  torque=+14.04N·m  vbus=23.53V
+0:00:06.126  raw=05 82 92 7f 8a 83 78 00  pos=  +79.32°  vel=   -9.4°/s (  -1.6rpm)  torque=+13.97N·m  vbus=23.53V
+0:00:06.148  raw=05 82 91 7f 8a 8c 78 00  pos=  +79.15°  vel=   -9.4°/s (  -1.6rpm)  torque=+14.17N·m  vbus=23.53V
+0:00:06.169  raw=05 82 90 7f 5a 88 78 00  pos=  +78.98°  vel=  -13.2°/s (  -2.2rpm)  torque=+14.08N·m  vbus=23.53V
+0:00:06.191  raw=05 82 8e 7f 2a 93 78 00  pos=  +78.65°  vel=  -17.0°/s (  -2.8rpm)  torque=+14.32N·m  vbus=23.53V
+0:00:06.212  raw=05 82 8c 7f 3a 85 78 00  pos=  +78.32°  vel=  -15.7°/s (  -2.6rpm)  torque=+14.02N·m  vbus=23.53V
+0:00:06.233  raw=05 82 8a 7f 2a 8f 78 00  pos=  +77.98°  vel=  -17.0°/s (  -2.8rpm)  torque=+14.23N·m  vbus=23.53V
+0:00:06.255  raw=05 82 88 7f 0a 98 78 00  pos=  +77.65°  vel=  -19.5°/s (  -3.3rpm)  torque=+14.43N·m  vbus=23.53V
+0:00:06.277  raw=05 82 86 7f 2a 94 78 00  pos=  +77.31°  vel=  -17.0°/s (  -2.8rpm)  torque=+14.34N·m  vbus=23.53V
+0:00:06.299  raw=05 82 83 7f 2a 8b 78 00  pos=  +76.81°  vel=  -17.0°/s (  -2.8rpm)  torque=+14.15N·m  vbus=23.53V
+0:00:06.320  raw=05 82 81 7f 2a 91 78 00  pos=  +76.48°  vel=  -17.0°/s (  -2.8rpm)  torque=+14.28N·m  vbus=23.53V
+0:00:06.341  raw=05 82 7f 7f 1a 95 78 00  pos=  +76.15°  vel=  -18.3°/s (  -3.0rpm)  torque=+14.36N·m  vbus=23.53V
+0:00:06.362  raw=05 82 7c 7e fa 8e 78 00  pos=  +75.65°  vel=  -20.8°/s (  -3.5rpm)  torque=+14.21N·m  vbus=23.53V
+0:00:06.383  raw=05 82 7a 7f 4a 89 78 00  pos=  +75.31°  vel=  -14.5°/s (  -2.4rpm)  torque=+14.10N·m  vbus=23.53V
+0:00:06.405  raw=05 82 78 7f 3a 94 78 00  pos=  +74.98°  vel=  -15.7°/s (  -2.6rpm)  torque=+14.34N·m  vbus=23.53V
+0:00:06.426  raw=05 82 75 7e ea 89 78 00  pos=  +74.48°  vel=  -22.0°/s (  -3.7rpm)  torque=+14.10N·m  vbus=23.53V
+0:00:06.446  raw=05 82 73 7e fa 86 78 00  pos=  +74.14°  vel=  -20.8°/s (  -3.5rpm)  torque=+14.04N·m  vbus=23.53V
+0:00:06.468  raw=05 82 70 7f 0a 8c 78 00  pos=  +73.64°  vel=  -19.5°/s (  -3.3rpm)  torque=+14.17N·m  vbus=23.53V
+0:00:06.490  raw=05 82 6e 7e ea 8a 78 00  pos=  +73.31°  vel=  -22.0°/s (  -3.7rpm)  torque=+14.13N·m  vbus=23.53V
+0:00:06.511  raw=05 82 6b 7e fa 89 78 00  pos=  +72.81°  vel=  -20.8°/s (  -3.5rpm)  torque=+14.10N·m  vbus=23.53V
+0:00:06.532  raw=05 82 68 7f 1a 7d 78 00  pos=  +72.31°  vel=  -18.3°/s (  -3.0rpm)  torque=+13.84N·m  vbus=23.53V
+0:00:06.553  raw=05 82 65 7e ca 74 78 00  pos=  +71.80°  vel=  -24.6°/s (  -4.1rpm)  torque=+13.65N·m  vbus=23.53V
+0:00:06.574  raw=05 82 63 7f 0a 78 78 00  pos=  +71.47°  vel=  -19.5°/s (  -3.3rpm)  torque=+13.73N·m  vbus=23.53V
+0:00:06.596  raw=05 82 60 7e ba 78 78 00  pos=  +70.97°  vel=  -25.8°/s (  -4.3rpm)  torque=+13.73N·m  vbus=23.53V
+0:00:06.617  raw=05 82 5d 7e fa 73 78 00  pos=  +70.47°  vel=  -20.8°/s (  -3.5rpm)  torque=+13.63N·m  vbus=23.53V
+0:00:06.639  raw=05 82 5a 7e aa 74 78 00  pos=  +69.97°  vel=  -27.1°/s (  -4.5rpm)  torque=+13.65N·m  vbus=23.53V
+0:00:06.660  raw=05 82 57 7e da 69 78 00  pos=  +69.47°  vel=  -23.3°/s (  -3.9rpm)  torque=+13.41N·m  vbus=23.53V
+0:00:06.681  raw=05 82 54 7e ba 6c 78 00  pos=  +68.97°  vel=  -25.8°/s (  -4.3rpm)  torque=+13.47N·m  vbus=23.53V
+0:00:06.702  raw=05 82 51 7e ca 6b 78 00  pos=  +68.46°  vel=  -24.6°/s (  -4.1rpm)  torque=+13.45N·m  vbus=23.53V
+0:00:06.723  raw=05 82 4e 7e da 63 78 00  pos=  +67.96°  vel=  -23.3°/s (  -3.9rpm)  torque=+13.28N·m  vbus=23.53V
+0:00:06.744  raw=05 82 4b 7e ba 5f 78 00  pos=  +67.46°  vel=  -25.8°/s (  -4.3rpm)  torque=+13.19N·m  vbus=23.53V
+0:00:06.765  raw=05 82 48 7e da 5d 78 00  pos=  +66.96°  vel=  -23.3°/s (  -3.9rpm)  torque=+13.15N·m  vbus=23.53V
+0:00:06.786  raw=05 82 45 7e ba 58 78 00  pos=  +66.46°  vel=  -25.8°/s (  -4.3rpm)  torque=+13.04N·m  vbus=23.53V
+0:00:06.807  raw=05 82 42 7e ba 51 78 00  pos=  +65.96°  vel=  -25.8°/s (  -4.3rpm)  torque=+12.89N·m  vbus=23.53V
+0:00:06.829  raw=05 82 3e 7e ba 51 78 00  pos=  +65.29°  vel=  -25.8°/s (  -4.3rpm)  torque=+12.89N·m  vbus=23.53V
+0:00:06.849  raw=05 82 3b 7e ba 49 79 00  pos=  +64.79°  vel=  -25.8°/s (  -4.3rpm)  torque=+12.71N·m  vbus=23.73V
+0:00:06.870  raw=05 82 37 7e 8a 4a 78 00  pos=  +64.12°  vel=  -29.6°/s (  -4.9rpm)  torque=+12.74N·m  vbus=23.53V
+0:00:06.891  raw=05 82 34 7e 9a 45 78 00  pos=  +63.62°  vel=  -28.3°/s (  -4.7rpm)  torque=+12.63N·m  vbus=23.53V
+0:00:06.912  raw=05 82 31 7e ba 3e 79 00  pos=  +63.12°  vel=  -25.8°/s (  -4.3rpm)  torque=+12.47N·m  vbus=23.73V
+0:00:06.933  raw=05 82 2d 7e 9a 43 78 00  pos=  +62.45°  vel=  -28.3°/s (  -4.7rpm)  torque=+12.58N·m  vbus=23.53V
+0:00:06.954  raw=05 82 29 7e aa 3a 78 00  pos=  +61.79°  vel=  -27.1°/s (  -4.5rpm)  torque=+12.39N·m  vbus=23.53V
+0:00:06.979  raw=05 82 25 7e aa 39 78 00  pos=  +61.12°  vel=  -27.1°/s (  -4.5rpm)  torque=+12.37N·m  vbus=23.53V
+0:00:07.000  raw=05 82 21 7e 5a 3e 79 00  pos=  +60.45°  vel=  -33.4°/s (  -5.6rpm)  torque=+12.47N·m  vbus=23.73V
+0:00:07.021  raw=05 82 1d 7e 6a 35 79 00  pos=  +59.78°  vel=  -32.1°/s (  -5.4rpm)  torque=+12.28N·m  vbus=23.73V
+0:00:07.042  raw=05 82 1a 7e 8a 29 78 00  pos=  +59.28°  vel=  -29.6°/s (  -4.9rpm)  torque=+12.02N·m  vbus=23.53V
+0:00:07.064  raw=05 82 15 7e 5a 25 78 00  pos=  +58.45°  vel=  -33.4°/s (  -5.6rpm)  torque=+11.93N·m  vbus=23.53V
+0:00:07.085  raw=05 82 11 7e 4a 28 78 00  pos=  +57.78°  vel=  -34.6°/s (  -5.8rpm)  torque=+12.00N·m  vbus=23.53V
+0:00:07.105  raw=05 82 0d 7e 6a 21 78 00  pos=  +57.11°  vel=  -32.1°/s (  -5.4rpm)  torque=+11.85N·m  vbus=23.53V
+0:00:07.126  raw=05 82 09 7e 4a 1f 79 00  pos=  +56.44°  vel=  -34.6°/s (  -5.8rpm)  torque=+11.80N·m  vbus=23.73V
+0:00:07.147  raw=05 82 05 7e 5a 1f 78 00  pos=  +55.77°  vel=  -33.4°/s (  -5.6rpm)  torque=+11.80N·m  vbus=23.53V
+0:00:07.168  raw=05 82 01 7e 6a 14 79 00  pos=  +55.11°  vel=  -32.1°/s (  -5.4rpm)  torque=+11.56N·m  vbus=23.73V
+0:00:07.189  raw=05 81 fd 7e 6a 0e 79 00  pos=  +54.44°  vel=  -32.1°/s (  -5.4rpm)  torque=+11.43N·m  vbus=23.73V
+0:00:07.210  raw=05 81 f9 7e 4a 06 78 00  pos=  +53.77°  vel=  -34.6°/s (  -5.8rpm)  torque=+11.26N·m  vbus=23.53V
+0:00:07.231  raw=05 81 f5 7e 59 fd 79 00  pos=  +53.10°  vel=  -33.4°/s (  -5.6rpm)  torque=+11.06N·m  vbus=23.73V
+0:00:07.252  raw=05 81 f1 7e 79 f8 78 00  pos=  +52.43°  vel=  -30.9°/s (  -5.1rpm)  torque=+10.95N·m  vbus=23.53V
+0:00:07.273  raw=05 81 ed 7e 59 f2 79 00  pos=  +51.77°  vel=  -33.4°/s (  -5.6rpm)  torque=+10.82N·m  vbus=23.73V
+0:00:07.293  raw=05 81 e9 7e 69 e9 78 00  pos=  +51.10°  vel=  -32.1°/s (  -5.4rpm)  torque=+10.63N·m  vbus=23.53V
+0:00:07.315  raw=05 81 e5 7e 59 e5 79 00  pos=  +50.43°  vel=  -33.4°/s (  -5.6rpm)  torque=+10.54N·m  vbus=23.73V
+0:00:07.336  raw=05 81 e1 7e 69 d6 79 00  pos=  +49.76°  vel=  -32.1°/s (  -5.4rpm)  torque=+10.22N·m  vbus=23.73V
+0:00:07.358  raw=05 81 dd 7e 69 da 79 00  pos=  +49.09°  vel=  -32.1°/s (  -5.4rpm)  torque=+10.30N·m  vbus=23.73V
+0:00:07.379  raw=05 81 d9 7e 69 ce 79 00  pos=  +48.43°  vel=  -32.1°/s (  -5.4rpm)  torque=+10.04N·m  vbus=23.73V
+0:00:07.400  raw=05 81 d5 7e 69 ba 79 00  pos=  +47.76°  vel=  -32.1°/s (  -5.4rpm)  torque= +9.61N·m  vbus=23.73V
+0:00:07.421  raw=05 81 d1 7e 59 b8 78 00  pos=  +47.09°  vel=  -33.4°/s (  -5.6rpm)  torque= +9.57N·m  vbus=23.53V
+0:00:07.442  raw=05 81 cd 7e 49 b2 79 00  pos=  +46.42°  vel=  -34.6°/s (  -5.8rpm)  torque= +9.43N·m  vbus=23.73V
+0:00:07.464  raw=05 81 c9 7e 69 a5 79 00  pos=  +45.75°  vel=  -32.1°/s (  -5.4rpm)  torque= +9.15N·m  vbus=23.73V
+0:00:07.486  raw=05 81 c4 7e 39 a3 79 00  pos=  +44.92°  vel=  -35.9°/s (  -6.0rpm)  torque= +9.11N·m  vbus=23.73V
+0:00:07.507  raw=05 81 c0 7e 49 a2 79 00  pos=  +44.25°  vel=  -34.6°/s (  -5.8rpm)  torque= +9.09N·m  vbus=23.73V
+0:00:07.529  raw=05 81 bc 7e 59 9a 79 00  pos=  +43.58°  vel=  -33.4°/s (  -5.6rpm)  torque= +8.91N·m  vbus=23.73V
+0:00:07.549  raw=05 81 b7 7e 49 8d 79 00  pos=  +42.75°  vel=  -34.6°/s (  -5.8rpm)  torque= +8.63N·m  vbus=23.73V
+0:00:07.570  raw=05 81 b3 7e 49 87 79 00  pos=  +42.08°  vel=  -34.6°/s (  -5.8rpm)  torque= +8.50N·m  vbus=23.73V
+0:00:07.591  raw=05 81 af 7e 29 87 79 00  pos=  +41.41°  vel=  -37.1°/s (  -6.2rpm)  torque= +8.50N·m  vbus=23.73V
+0:00:07.612  raw=05 81 aa 7e 39 82 79 00  pos=  +40.58°  vel=  -35.9°/s (  -6.0rpm)  torque= +8.39N·m  vbus=23.73V
+0:00:07.634  raw=05 81 a6 7e 19 78 78 00  pos=  +39.91°  vel=  -38.4°/s (  -6.4rpm)  torque= +8.18N·m  vbus=23.53V
+0:00:07.655  raw=05 81 a1 7e 39 6e 79 00  pos=  +39.07°  vel=  -35.9°/s (  -6.0rpm)  torque= +7.96N·m  vbus=23.73V
+0:00:07.676  raw=05 81 9d 7e 29 65 78 00  pos=  +38.41°  vel=  -37.1°/s (  -6.2rpm)  torque= +7.76N·m  vbus=23.53V
+0:00:07.697  raw=05 81 99 7e 29 64 79 00  pos=  +37.74°  vel=  -37.1°/s (  -6.2rpm)  torque= +7.74N·m  vbus=23.73V
+0:00:07.718  raw=05 81 94 7e 39 59 79 00  pos=  +36.90°  vel=  -35.9°/s (  -6.0rpm)  torque= +7.50N·m  vbus=23.73V
+0:00:07.739  raw=05 81 90 7e 49 50 79 00  pos=  +36.24°  vel=  -34.6°/s (  -5.8rpm)  torque= +7.31N·m  vbus=23.73V
+0:00:07.761  raw=05 81 8b 7e 19 4f 79 00  pos=  +35.40°  vel=  -38.4°/s (  -6.4rpm)  torque= +7.29N·m  vbus=23.73V
+0:00:07.782  raw=05 81 87 7e 39 49 79 00  pos=  +34.73°  vel=  -35.9°/s (  -6.0rpm)  torque= +7.15N·m  vbus=23.73V
+0:00:07.803  raw=05 81 82 7e 59 3d 79 00  pos=  +33.90°  vel=  -33.4°/s (  -5.6rpm)  torque= +6.89N·m  vbus=23.73V
+0:00:07.824  raw=05 81 7e 7e 59 34 79 00  pos=  +33.23°  vel=  -33.4°/s (  -5.6rpm)  torque= +6.70N·m  vbus=23.73V
+0:00:07.845  raw=05 81 7a 7e 39 2d 79 00  pos=  +32.56°  vel=  -35.9°/s (  -6.0rpm)  torque= +6.55N·m  vbus=23.73V
+0:00:07.867  raw=05 81 75 7e 39 35 79 00  pos=  +31.73°  vel=  -35.9°/s (  -6.0rpm)  torque= +6.72N·m  vbus=23.73V
+0:00:07.888  raw=05 81 71 7e 79 1e 79 00  pos=  +31.06°  vel=  -30.9°/s (  -5.1rpm)  torque= +6.22N·m  vbus=23.73V
+0:00:07.910  raw=05 81 6d 7e 69 10 79 00  pos=  +30.39°  vel=  -32.1°/s (  -5.4rpm)  torque= +5.92N·m  vbus=23.73V
+0:00:07.932  raw=05 81 69 7e 59 08 79 00  pos=  +29.72°  vel=  -33.4°/s (  -5.6rpm)  torque= +5.74N·m  vbus=23.73V
+0:00:07.952  raw=05 81 65 7e 68 fc 79 00  pos=  +29.06°  vel=  -32.1°/s (  -5.4rpm)  torque= +5.48N·m  vbus=23.73V
+0:00:07.975  raw=05 81 61 7e 58 fa 79 00  pos=  +28.39°  vel=  -33.4°/s (  -5.6rpm)  torque= +5.44N·m  vbus=23.73V
+0:00:07.996  raw=05 81 5d 7e 68 ed 79 00  pos=  +27.72°  vel=  -32.1°/s (  -5.4rpm)  torque= +5.16N·m  vbus=23.73V
+0:00:08.016  raw=05 81 59 7e 68 ec 79 00  pos=  +27.05°  vel=  -32.1°/s (  -5.4rpm)  torque= +5.14N·m  vbus=23.73V
+0:00:08.037  raw=05 81 55 7e 88 de 79 00  pos=  +26.38°  vel=  -29.6°/s (  -4.9rpm)  torque= +4.83N·m  vbus=23.73V
+0:00:08.059  raw=05 81 51 7e 78 d6 79 00  pos=  +25.72°  vel=  -30.9°/s (  -5.1rpm)  torque= +4.66N·m  vbus=23.73V
+0:00:08.081  raw=05 81 4c 7e 58 ce 79 00  pos=  +24.88°  vel=  -33.4°/s (  -5.6rpm)  torque= +4.48N·m  vbus=23.73V
+0:00:08.102  raw=05 81 48 7e 38 cb 79 00  pos=  +24.21°  vel=  -35.9°/s (  -6.0rpm)  torque= +4.42N·m  vbus=23.73V
+0:00:08.123  raw=05 81 45 7e 88 bf 79 00  pos=  +23.71°  vel=  -29.6°/s (  -4.9rpm)  torque= +4.16N·m  vbus=23.73V
+0:00:08.144  raw=05 81 41 7e 88 bb 79 00  pos=  +23.04°  vel=  -29.6°/s (  -4.9rpm)  torque= +4.07N·m  vbus=23.73V
+0:00:08.166  raw=05 81 3d 7e 88 bb 79 00  pos=  +22.38°  vel=  -29.6°/s (  -4.9rpm)  torque= +4.07N·m  vbus=23.73V
+0:00:08.188  raw=05 81 38 7e 78 aa 79 00  pos=  +21.54°  vel=  -30.9°/s (  -5.1rpm)  torque= +3.70N·m  vbus=23.73V
+0:00:08.209  raw=05 81 34 7e 78 a7 79 00  pos=  +20.87°  vel=  -30.9°/s (  -5.1rpm)  torque= +3.64N·m  vbus=23.73V
+0:00:08.231  raw=05 81 30 7e 78 9a 79 00  pos=  +20.21°  vel=  -30.9°/s (  -5.1rpm)  torque= +3.35N·m  vbus=23.73V
+0:00:08.253  raw=05 81 2d 7e 88 94 79 00  pos=  +19.70°  vel=  -29.6°/s (  -4.9rpm)  torque= +3.22N·m  vbus=23.73V
+0:00:08.274  raw=05 81 29 7e a8 81 79 00  pos=  +19.04°  vel=  -27.1°/s (  -4.5rpm)  torque= +2.81N·m  vbus=23.73V
+0:00:08.295  raw=05 81 25 7e a8 84 79 00  pos=  +18.37°  vel=  -27.1°/s (  -4.5rpm)  torque= +2.88N·m  vbus=23.73V
+0:00:08.316  raw=05 81 22 7e c8 7a 79 00  pos=  +17.87°  vel=  -24.6°/s (  -4.1rpm)  torque= +2.66N·m  vbus=23.73V
+0:00:08.338  raw=05 81 1e 7e 98 74 79 00  pos=  +17.20°  vel=  -28.3°/s (  -4.7rpm)  torque= +2.53N·m  vbus=23.73V
+0:00:08.360  raw=05 81 1a 7e a8 75 79 00  pos=  +16.53°  vel=  -27.1°/s (  -4.5rpm)  torque= +2.55N·m  vbus=23.73V
+0:00:08.381  raw=05 81 17 7e b8 67 79 00  pos=  +16.03°  vel=  -25.8°/s (  -4.3rpm)  torque= +2.25N·m  vbus=23.73V
+0:00:08.402  raw=05 81 14 7e a8 64 79 00  pos=  +15.53°  vel=  -27.1°/s (  -4.5rpm)  torque= +2.18N·m  vbus=23.73V
+0:00:08.422  raw=05 81 10 7e d8 5b 79 00  pos=  +14.86°  vel=  -23.3°/s (  -3.9rpm)  torque= +1.99N·m  vbus=23.73V
+0:00:08.445  raw=05 81 0d 7e c8 59 79 00  pos=  +14.36°  vel=  -24.6°/s (  -4.1rpm)  torque= +1.94N·m  vbus=23.73V
+0:00:08.465  raw=05 81 0a 7e c8 51 79 00  pos=  +13.86°  vel=  -24.6°/s (  -4.1rpm)  torque= +1.77N·m  vbus=23.73V
+0:00:08.486  raw=05 81 07 7e e8 4c 79 00  pos=  +13.36°  vel=  -22.0°/s (  -3.7rpm)  torque= +1.66N·m  vbus=23.73V
+0:00:08.507  raw=05 81 04 7e e8 44 79 00  pos=  +12.86°  vel=  -22.0°/s (  -3.7rpm)  torque= +1.49N·m  vbus=23.73V
+0:00:08.528  raw=05 81 01 7e f8 3f 79 00  pos=  +12.36°  vel=  -20.8°/s (  -3.5rpm)  torque= +1.38N·m  vbus=23.73V
+0:00:08.549  raw=05 80 fe 7f 18 37 79 00  pos=  +11.86°  vel=  -18.3°/s (  -3.0rpm)  torque= +1.21N·m  vbus=23.73V
+0:00:08.570  raw=05 80 fb 7e e8 34 79 00  pos=  +11.36°  vel=  -22.0°/s (  -3.7rpm)  torque= +1.14N·m  vbus=23.73V
+0:00:08.591  raw=05 80 f9 7e e8 26 79 00  pos=  +11.02°  vel=  -22.0°/s (  -3.7rpm)  torque= +0.84N·m  vbus=23.73V
+0:00:08.612  raw=05 80 f6 7f 48 23 79 00  pos=  +10.52°  vel=  -14.5°/s (  -2.4rpm)  torque= +0.77N·m  vbus=23.73V
+0:00:08.633  raw=05 80 f4 7f 08 1e 79 00  pos=  +10.19°  vel=  -19.5°/s (  -3.3rpm)  torque= +0.66N·m  vbus=23.73V
+0:00:08.654  raw=05 80 f1 7f 28 22 79 00  pos=   +9.69°  vel=  -17.0°/s (  -2.8rpm)  torque= +0.75N·m  vbus=23.73V
+0:00:08.676  raw=05 80 ef 7f 58 0b 79 00  pos=   +9.35°  vel=  -13.2°/s (  -2.2rpm)  torque= +0.25N·m  vbus=23.73V
+0:00:08.697  raw=05 80 ed 7f 98 07 79 00  pos=   +9.02°  vel=   -8.2°/s (  -1.4rpm)  torque= +0.16N·m  vbus=23.73V
+0:00:08.718  raw=05 80 eb 7f 28 05 79 00  pos=   +8.68°  vel=  -17.0°/s (  -2.8rpm)  torque= +0.12N·m  vbus=23.73V
+0:00:08.739  raw=05 80 e8 7f 18 04 79 00  pos=   +8.18°  vel=  -18.3°/s (  -3.0rpm)  torque= +0.10N·m  vbus=23.73V
+0:00:08.759  raw=05 80 e6 7f 38 09 79 00  pos=   +7.85°  vel=  -15.7°/s (  -2.6rpm)  torque= +0.21N·m  vbus=23.73V
+0:00:08.780  raw=05 80 e4 7f 38 02 79 00  pos=   +7.51°  vel=  -15.7°/s (  -2.6rpm)  torque= +0.05N·m  vbus=23.73V
+0:00:08.801  raw=05 80 e2 7f 48 03 79 00  pos=   +7.18°  vel=  -14.5°/s (  -2.4rpm)  torque= +0.08N·m  vbus=23.73V
+0:00:08.822  raw=05 80 e0 7f 57 f8 79 00  pos=   +6.85°  vel=  -13.2°/s (  -2.2rpm)  torque= -0.16N·m  vbus=23.73V
+0:00:08.843  raw=05 80 dd 7f 17 fb 79 00  pos=   +6.35°  vel=  -18.3°/s (  -3.0rpm)  torque= -0.10N·m  vbus=23.73V
+0:00:08.865  raw=05 80 db 7f 08 08 79 00  pos=   +6.01°  vel=  -19.5°/s (  -3.3rpm)  torque= +0.18N·m  vbus=23.73V
+0:00:08.886  raw=05 80 d8 7f 47 f7 79 00  pos=   +5.51°  vel=  -14.5°/s (  -2.4rpm)  torque= -0.18N·m  vbus=23.73V
+0:00:08.907  raw=05 80 d6 7f 57 f3 79 00  pos=   +5.18°  vel=  -13.2°/s (  -2.2rpm)  torque= -0.27N·m  vbus=23.73V
+0:00:08.929  raw=05 80 d4 7f 67 f4 79 00  pos=   +4.84°  vel=  -12.0°/s (  -2.0rpm)  torque= -0.25N·m  vbus=23.73V
+0:00:08.949  raw=05 80 d2 7f 87 f7 79 00  pos=   +4.51°  vel=   -9.4°/s (  -1.6rpm)  torque= -0.18N·m  vbus=23.73V
+0:00:08.970  raw=05 80 d0 7f 38 02 79 00  pos=   +4.17°  vel=  -15.7°/s (  -2.6rpm)  torque= +0.05N·m  vbus=23.73V
+0:00:08.991  raw=05 80 ce 7f 28 05 79 00  pos=   +3.84°  vel=  -17.0°/s (  -2.8rpm)  torque= +0.12N·m  vbus=23.73V
+0:00:09.012  raw=05 80 cc 7f 47 fb 79 00  pos=   +3.51°  vel=  -14.5°/s (  -2.4rpm)  torque= -0.10N·m  vbus=23.73V
+0:00:09.034  raw=05 80 cb 7f 67 f9 79 00  pos=   +3.34°  vel=  -12.0°/s (  -2.0rpm)  torque= -0.14N·m  vbus=23.73V
+0:00:09.056  raw=05 80 c9 7f 97 ea 79 00  pos=   +3.01°  vel=   -8.2°/s (  -1.4rpm)  torque= -0.47N·m  vbus=23.73V
+0:00:09.077  raw=05 80 c8 7f 77 f5 79 00  pos=   +2.84°  vel=  -10.7°/s (  -1.8rpm)  torque= -0.23N·m  vbus=23.73V
+0:00:09.099  raw=05 80 c6 7f 37 fd 79 00  pos=   +2.50°  vel=  -15.7°/s (  -2.6rpm)  torque= -0.05N·m  vbus=23.73V
+0:00:09.121  raw=05 80 c5 7f 87 eb 79 00  pos=   +2.34°  vel=   -9.4°/s (  -1.6rpm)  torque= -0.45N·m  vbus=23.73V
+0:00:09.143  raw=05 80 c3 7f b7 e2 79 00  pos=   +2.00°  vel=   -5.7°/s (  -0.9rpm)  torque= -0.64N·m  vbus=23.73V
+0:00:09.164  raw=05 80 c2 7f 77 f2 79 00  pos=   +1.84°  vel=  -10.7°/s (  -1.8rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:09.185  raw=05 80 c1 7f c7 dc 79 00  pos=   +1.67°  vel=   -4.4°/s (  -0.7rpm)  torque= -0.77N·m  vbus=23.73V
+0:00:09.206  raw=05 80 c1 7f 87 e8 79 00  pos=   +1.67°  vel=   -9.4°/s (  -1.6rpm)  torque= -0.51N·m  vbus=23.73V
+0:00:09.227  raw=05 80 c0 7f d7 d7 79 00  pos=   +1.50°  vel=   -3.1°/s (  -0.5rpm)  torque= -0.88N·m  vbus=23.73V
+0:00:09.249  raw=05 80 c0 7f f7 ce 79 00  pos=   +1.50°  vel=   -0.6°/s (  -0.1rpm)  torque= -1.07N·m  vbus=23.73V
+0:00:09.271  raw=05 80 c0 7f f7 cd 79 00  pos=   +1.50°  vel=   -0.6°/s (  -0.1rpm)  torque= -1.10N·m  vbus=23.73V
+0:00:09.293  raw=05 80 c0 7f f7 c3 79 00  pos=   +1.50°  vel=   -0.6°/s (  -0.1rpm)  torque= -1.31N·m  vbus=23.73V
+0:00:09.314  raw=05 80 c0 80 07 c7 79 00  pos=   +1.50°  vel=   +0.6°/s (  +0.1rpm)  torque= -1.23N·m  vbus=23.73V
+0:00:09.336  raw=05 80 c0 7f f7 c3 79 00  pos=   +1.50°  vel=   -0.6°/s (  -0.1rpm)  torque= -1.31N·m  vbus=23.73V
+0:00:09.358  raw=05 80 c0 7f f7 cc 79 00  pos=   +1.50°  vel=   -0.6°/s (  -0.1rpm)  torque= -1.12N·m  vbus=23.73V
+0:00:09.379  raw=05 80 bf 7f 97 d3 79 00  pos=   +1.34°  vel=   -8.2°/s (  -1.4rpm)  torque= -0.97N·m  vbus=23.73V
+0:00:09.400  raw=05 80 be 7f c7 d0 79 00  pos=   +1.17°  vel=   -4.4°/s (  -0.7rpm)  torque= -1.03N·m  vbus=23.73V
+0:00:09.421  raw=05 80 be 7f d7 d5 79 00  pos=   +1.17°  vel=   -3.1°/s (  -0.5rpm)  torque= -0.92N·m  vbus=23.73V
+0:00:09.443  raw=05 80 bd 7f 97 e3 79 00  pos=   +1.00°  vel=   -8.2°/s (  -1.4rpm)  torque= -0.62N·m  vbus=23.73V
+0:00:09.465  raw=05 80 bd 7f a7 e6 79 00  pos=   +1.00°  vel=   -6.9°/s (  -1.2rpm)  torque= -0.55N·m  vbus=23.73V
+0:00:09.486  raw=05 80 bc 7f c7 e5 79 00  pos=   +0.83°  vel=   -4.4°/s (  -0.7rpm)  torque= -0.58N·m  vbus=23.73V
+0:00:09.507  raw=05 80 bc 7f b7 ea 79 00  pos=   +0.83°  vel=   -5.7°/s (  -0.9rpm)  torque= -0.47N·m  vbus=23.73V
+0:00:09.527  raw=05 80 bb 7f d7 ee 79 00  pos=   +0.67°  vel=   -3.1°/s (  -0.5rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:09.549  raw=05 80 ba 7f b7 f3 79 00  pos=   +0.50°  vel=   -5.7°/s (  -0.9rpm)  torque= -0.27N·m  vbus=23.73V
+0:00:09.571  raw=05 80 ba 7f e7 ef 79 00  pos=   +0.50°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:09.592  raw=05 80 ba 7f e7 e7 79 00  pos=   +0.50°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.53N·m  vbus=23.73V
+0:00:09.613  raw=05 80 ba 7f e7 e7 79 00  pos=   +0.50°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.53N·m  vbus=23.73V
+0:00:09.634  raw=05 80 ba 7f f7 e8 79 00  pos=   +0.50°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.51N·m  vbus=23.73V
+0:00:09.655  raw=05 80 b9 7f c7 f8 79 00  pos=   +0.33°  vel=   -4.4°/s (  -0.7rpm)  torque= -0.16N·m  vbus=23.73V
+0:00:09.676  raw=05 80 b9 7f f7 e9 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.49N·m  vbus=23.73V
+0:00:09.697  raw=05 80 b9 80 07 e9 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.49N·m  vbus=23.73V
+0:00:09.718  raw=05 80 b9 7f f7 ec 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.42N·m  vbus=23.73V
+0:00:09.739  raw=05 80 b9 80 07 ed 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.40N·m  vbus=23.73V
+0:00:09.761  raw=05 80 b9 7f e7 f2 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:09.782  raw=05 80 b9 80 07 e9 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.49N·m  vbus=23.73V
+0:00:09.803  raw=05 80 b9 7f f7 ee 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:09.824  raw=05 80 b9 7f f7 ed 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.40N·m  vbus=23.73V
+0:00:09.845  raw=05 80 b9 80 07 e9 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.49N·m  vbus=23.73V
+0:00:09.866  raw=05 80 b9 7f f7 ee 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:09.887  raw=05 80 b9 80 07 ed 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.40N·m  vbus=23.73V
+0:00:09.907  raw=05 80 b9 80 07 ef 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:09.928  raw=05 80 b9 7f e7 e7 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.53N·m  vbus=23.73V
+0:00:09.949  raw=05 80 b9 7f e7 f0 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.34N·m  vbus=23.73V
+0:00:09.970  raw=05 80 b9 7f e7 ee 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:09.991  raw=05 80 b9 7f f7 eb 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.45N·m  vbus=23.73V
+0:00:10.012  raw=05 80 b9 7f f7 ef 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:10.034  raw=05 80 b9 7f f7 f1 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.31N·m  vbus=23.73V
+0:00:10.055  raw=05 80 b9 7f f7 ee 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:10.076  raw=05 80 b9 80 07 ee 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:10.097  raw=05 80 b9 80 07 e4 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.60N·m  vbus=23.73V
+0:00:10.119  raw=05 80 b9 7f f7 ee 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:10.141  raw=05 80 b9 7f f7 ee 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:10.163  raw=05 80 b9 7f e7 eb 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.45N·m  vbus=23.73V
+0:00:10.184  raw=05 80 b9 7f e7 e8 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.51N·m  vbus=23.73V
+0:00:10.206  raw=05 80 b9 7f e7 ee 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:10.227  raw=05 80 b9 7f f7 ed 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.40N·m  vbus=23.73V
+0:00:10.248  raw=05 80 b9 7f f7 ec 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.42N·m  vbus=23.73V
+0:00:10.269  raw=05 80 b9 80 07 ef 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:10.290  raw=05 80 b9 7f f7 e9 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.49N·m  vbus=23.73V
+0:00:10.311  raw=05 80 b9 7f e7 f2 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:10.333  raw=05 80 b9 7f e7 ee 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:10.354  raw=05 80 b9 7f f7 ee 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:10.376  raw=05 80 b9 7f f7 ee 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:10.397  raw=05 80 b9 7f e7 ed 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.40N·m  vbus=23.73V
+0:00:10.418  raw=05 80 b9 7f f7 ec 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.42N·m  vbus=23.73V
+0:00:10.439  raw=05 80 b9 7f f7 ee 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:10.460  raw=05 80 b9 80 07 f3 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.27N·m  vbus=23.73V
+0:00:10.482  raw=05 80 b9 7f e7 ec 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.42N·m  vbus=23.73V
+0:00:10.502  raw=05 80 b9 80 07 f1 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.31N·m  vbus=23.73V
+0:00:10.523  raw=05 80 b9 7f f7 ec 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.42N·m  vbus=23.73V
+0:00:10.545  raw=05 80 b9 7f f7 ec 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.42N·m  vbus=23.73V
+0:00:10.566  raw=05 80 b9 7f e7 ef 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:10.587  raw=05 80 b9 7f f7 f0 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.34N·m  vbus=23.73V
+0:00:10.608  raw=05 80 b9 7f e7 e9 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.49N·m  vbus=23.73V
+0:00:10.630  raw=05 80 b9 80 07 ee 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:10.651  raw=05 80 b9 7f f7 f0 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.34N·m  vbus=23.73V
+0:00:10.674  raw=05 80 b9 7f f7 ec 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.42N·m  vbus=23.73V
+0:00:10.696  raw=05 80 b9 80 17 f2 79 00  pos=   +0.33°  vel=   +1.9°/s (  +0.3rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:10.718  raw=05 80 b9 7f e7 f1 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.31N·m  vbus=23.73V
+0:00:10.739  raw=05 80 b9 7f f7 f2 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:10.759  raw=05 80 b9 7f e7 ee 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:10.781  raw=05 80 b9 7f f7 f2 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:10.803  raw=05 80 b9 7f f7 ef 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:10.823  raw=05 80 b9 7f f7 ed 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.40N·m  vbus=23.73V
+0:00:10.844  raw=05 80 b9 80 07 f2 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:10.865  raw=05 80 b9 7f f7 f2 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:10.887  raw=05 80 b9 7f f7 ef 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:10.909  raw=05 80 b9 7f f7 f0 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.34N·m  vbus=23.73V
+0:00:10.931  raw=05 80 b9 7f f7 f3 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.27N·m  vbus=23.73V
+0:00:10.952  raw=05 80 b9 80 07 ee 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:10.973  raw=05 80 b9 80 07 f4 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.25N·m  vbus=23.73V
+0:00:10.993  raw=05 80 b9 7f e7 ee 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:11.014  raw=05 80 b9 7f f7 ef 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:11.036  raw=05 80 b9 80 07 ee 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:11.057  raw=05 80 b9 7f f7 ee 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:11.079  raw=05 80 b9 80 07 f7 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.18N·m  vbus=23.73V
+0:00:11.100  raw=05 80 b9 80 07 ee 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:11.120  raw=05 80 b9 7f e7 ed 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.40N·m  vbus=23.73V
+0:00:11.142  raw=05 80 b9 7f f7 f2 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:11.162  raw=05 80 b9 7f d7 ec 79 00  pos=   +0.33°  vel=   -3.1°/s (  -0.5rpm)  torque= -0.42N·m  vbus=23.73V
+0:00:11.184  raw=05 80 b9 80 07 f3 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.27N·m  vbus=23.73V
+0:00:11.205  raw=05 80 b9 7f e7 ee 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:11.227  raw=05 80 b9 7f e7 f0 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.34N·m  vbus=23.73V
+0:00:11.249  raw=05 80 b9 7f f7 ee 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:11.271  raw=05 80 b9 7f e7 ef 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:11.293  raw=05 80 b9 80 07 ee 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:11.314  raw=05 80 b9 7f f7 f3 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.27N·m  vbus=23.73V
+0:00:11.335  raw=05 80 b9 7f e7 ef 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:11.356  raw=05 80 b9 7f f7 ee 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:11.378  raw=05 80 b9 80 07 ed 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.40N·m  vbus=23.73V
+0:00:11.399  raw=05 80 b9 7f f7 ef 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:11.419  raw=05 80 b9 80 07 ec 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.42N·m  vbus=23.73V
+0:00:11.440  raw=05 80 b9 7f e7 f0 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.34N·m  vbus=23.73V
+0:00:11.463  raw=05 80 b9 7f d7 f0 79 00  pos=   +0.33°  vel=   -3.1°/s (  -0.5rpm)  torque= -0.34N·m  vbus=23.73V
+0:00:11.484  raw=05 80 b9 7f f7 ef 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:11.505  raw=05 80 b9 7f e7 ef 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:11.527  raw=05 80 b9 7f f7 f0 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.34N·m  vbus=23.73V
+0:00:11.548  raw=05 80 b9 80 07 ed 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.40N·m  vbus=23.73V
+0:00:11.569  raw=05 80 b9 7f f7 f0 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.34N·m  vbus=23.73V
+0:00:11.589  raw=05 80 b9 7f f7 f0 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.34N·m  vbus=23.73V
+0:00:11.610  raw=05 80 b9 7f f7 f1 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.31N·m  vbus=23.73V
+0:00:11.631  raw=05 80 b9 7f f7 f0 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.34N·m  vbus=23.73V
+0:00:11.652  raw=05 80 b9 7f e7 ef 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:11.673  raw=05 80 b9 7f f7 f2 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:11.694  raw=05 80 b9 7f f7 ee 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:11.716  raw=05 80 b9 7f e7 f3 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.27N·m  vbus=23.73V
+0:00:11.738  raw=05 80 b9 7f e7 f3 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.27N·m  vbus=23.73V
+0:00:11.759  raw=05 80 b9 80 07 ef 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:11.780  raw=05 80 b9 7f f7 ef 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:11.800  raw=05 80 b9 80 07 f2 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:11.821  raw=05 80 b9 7f f7 f1 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.31N·m  vbus=23.73V
+0:00:11.844  raw=05 80 b9 7f f7 f1 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.31N·m  vbus=23.73V
+0:00:11.865  raw=05 80 b9 7f f7 f4 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.25N·m  vbus=23.73V
+0:00:11.887  raw=05 80 b9 7f e7 ef 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:11.909  raw=05 80 b9 80 07 ef 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:11.931  raw=05 80 b9 7f e7 f2 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:11.952  raw=05 80 b9 7f e7 f1 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.31N·m  vbus=23.73V
+0:00:11.974  raw=05 80 b9 7f f7 f2 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:11.995  raw=05 80 b9 7f f7 f2 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:12.017  raw=05 80 b9 7f e7 ee 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:12.038  raw=05 80 b9 7f f7 f2 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:12.059  raw=05 80 b9 7f f7 f0 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.34N·m  vbus=23.73V
+0:00:12.080  raw=05 80 b9 7f f7 f3 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.27N·m  vbus=23.73V
+0:00:12.101  raw=05 80 b9 7f f7 f2 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:12.122  raw=05 80 b9 7f f7 ef 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:12.144  raw=05 80 b9 7f e7 ef 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:12.165  raw=05 80 b9 80 07 ef 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:12.186  raw=05 80 b9 7f f7 f1 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.31N·m  vbus=23.73V
+0:00:12.208  raw=05 80 b9 7f e7 ee 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:12.230  raw=05 80 b9 80 07 f3 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.27N·m  vbus=23.73V
+0:00:12.251  raw=05 80 b9 7f f7 ed 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.40N·m  vbus=23.73V
+0:00:12.272  raw=05 80 b9 7f f7 f0 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.34N·m  vbus=23.73V
+0:00:12.292  raw=05 80 b9 7f f7 ef 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:12.313  raw=05 80 b9 7f e7 ec 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.42N·m  vbus=23.73V
+0:00:12.334  raw=05 80 b9 7f d7 f1 79 00  pos=   +0.33°  vel=   -3.1°/s (  -0.5rpm)  torque= -0.31N·m  vbus=23.73V
+0:00:12.355  raw=05 80 b9 7f f7 f4 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.25N·m  vbus=23.73V
+0:00:12.376  raw=05 80 b9 7f e7 f0 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.34N·m  vbus=23.73V
+0:00:12.397  raw=05 80 b9 80 07 f2 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:12.418  raw=05 80 b9 7f f7 f0 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.34N·m  vbus=23.73V
+0:00:12.439  raw=05 80 b9 80 07 ee 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:12.460  raw=05 80 b9 80 07 f2 79 00  pos=   +0.33°  vel=   +0.6°/s (  +0.1rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:12.481  raw=05 80 b9 7f f7 f3 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.27N·m  vbus=23.73V
+0:00:12.502  raw=05 80 b9 7f e7 ee 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.38N·m  vbus=23.73V
+0:00:12.523  raw=05 80 b9 7f e7 ef 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:12.544  raw=05 80 b9 7f d7 ea 79 00  pos=   +0.33°  vel=   -3.1°/s (  -0.5rpm)  torque= -0.47N·m  vbus=23.73V
+0:00:12.566  raw=05 80 b9 7f f7 f2 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.29N·m  vbus=23.73V
+0:00:12.586  raw=05 80 b9 7f f7 ea 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.47N·m  vbus=23.73V
+0:00:12.607  raw=05 80 b9 7f f7 ed 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.40N·m  vbus=23.73V
+0:00:12.628  raw=05 80 b9 7f e7 ef 79 00  pos=   +0.33°  vel=   -1.9°/s (  -0.3rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:12.649  raw=05 80 b9 7f f7 ef 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.36N·m  vbus=23.73V
+0:00:12.670  raw=05 80 b9 7f f7 f3 79 00  pos=   +0.33°  vel=   -0.6°/s (  -0.1rpm)  torque= -0.27N·m  vbus=23.73V
+0:00:12.691  [rest] motor settled at 0.0° resting position: +0.33°
+0:00:12.701  [peak] +19.10 N·m at +74.81°  (43% of ±44.46 N·m wire range)
+0:00:12.701  [done] disabled

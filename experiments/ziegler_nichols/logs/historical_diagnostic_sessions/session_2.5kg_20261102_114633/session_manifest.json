@@ -1,0 +1,31 @@
+[
+  {
+    "step": 1,
+    "phase": "Phase1_KuSearch",
+    "test_tag": "step1",
+    "archived_log": "actuator_sdk_share/applications/logs/session_2.5kg_20261102_114633/01_Phase1_KuSearch_step1_Kp15.0_Kd0.00_Tff0.0.log",
+    "diagnosis": "SUSTAINED_OSCILLATION",
+    "action_note": "Locked Ku=15.0, Tu=0.150s",
+    "metrics": {
+      "log_path": "actuator_sdk_share/applications/logs/moveto-20261102-114741-id5-agent_2p5kg_ku_step_1.log",
+      "target_deg": 15.0,
+      "start_deg": 4.01,
+      "kp_cmd": 15.0,
+      "kd_cmd": 0.0,
+      "tff_cmd": 0.0,
+      "budget_cmd": 0.0,
+      "peak_deg": 15.03,
+      "final_deg": 12.06804347826087,
+      "overshoot_deg": 0.02999999999999936,
+      "overshoot_pct": 0.27297543221109516,
+      "steady_state_error_deg": 2.9319565217391297,
+      "peak_torque_nm": 6.31,
+      "holding_torque_nm": 1.255,
+      "standstill_torque_sigma": 0.05400281796189982,
+      "ringing_cycles": 1,
+      "oscillation_period_sec": 0.15003030303030304,
+      "is_sustained_oscillation": true,
+      "samples_count": 234
+    }
+  }
+]
